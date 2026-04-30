@@ -1,0 +1,9 @@
+{
+  "className": "Sound",
+  "properties": {
+    "AcousticSimulationEnabled": {
+      "Bool": true
+    },
+    "AudioContent": "http://www.roblox.com/asset/?id=147722165"
+  }
+}

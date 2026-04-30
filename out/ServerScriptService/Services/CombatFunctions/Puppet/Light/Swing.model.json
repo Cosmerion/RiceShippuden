@@ -1,0 +1,11 @@
+{
+  "className": "Sound",
+  "properties": {
+    "AcousticSimulationEnabled": {
+      "Bool": true
+    },
+    "PlaybackSpeed": 1.149999976158142,
+    "Volume": 0.3499999940395355,
+    "AudioContent": "http://www.roblox.com/asset/?id=28166555"
+  }
+}

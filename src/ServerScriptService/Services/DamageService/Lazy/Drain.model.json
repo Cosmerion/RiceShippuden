@@ -1,0 +1,111 @@
+{
+  "className": "ParticleEmitter",
+  "properties": {
+    "FlipbookBlendFrames": {
+      "Bool": true
+    },
+    "Rate": 100.0,
+    "RotSpeed": {
+      "NumberRange": [
+        -50.0,
+        50.0
+      ]
+    },
+    "SpreadAngle": [
+      360.0,
+      360.0
+    ],
+    "Rotation": {
+      "NumberRange": [
+        -180.0,
+        180.0
+      ]
+    },
+    "Speed": {
+      "NumberRange": [
+        10.0,
+        10.0
+      ]
+    },
+    "Texture": "rbxassetid://242911609",
+    "Size": {
+      "NumberSequence": {
+        "keypoints": [
+          {
+            "time": 0.0,
+            "value": 1.6249996,
+            "envelope": 0.0
+          },
+          {
+            "time": 1.0,
+            "value": 0.0,
+            "envelope": 0.0
+          }
+        ]
+      }
+    },
+    "LockedToPart": true,
+    "Acceleration": [
+      0.0,
+      10.0,
+      0.0
+    ],
+    "Drag": 2.0,
+    "Lifetime": {
+      "NumberRange": [
+        0.4,
+        0.9
+      ]
+    },
+    "Transparency": {
+      "NumberSequence": {
+        "keypoints": [
+          {
+            "time": 0.0,
+            "value": 1.0,
+            "envelope": 0.0
+          },
+          {
+            "time": 0.006134969,
+            "value": 0.0,
+            "envelope": 0.0
+          },
+          {
+            "time": 0.52607363,
+            "value": 0.87113404,
+            "envelope": 0.0
+          },
+          {
+            "time": 1.0,
+            "value": 1.0,
+            "envelope": 0.0
+          }
+        ]
+      }
+    },
+    "Color": {
+      "ColorSequence": {
+        "keypoints": [
+          {
+            "time": 0.0,
+            "color": [
+              0.03529412,
+              0.5372549,
+              0.8117648
+            ]
+          },
+          {
+            "time": 1.0,
+            "color": [
+              0.03529412,
+              0.5372549,
+              0.8117648
+            ]
+          }
+        ]
+      }
+    },
+    "LightEmission": 1.0,
+    "ZOffset": 1.0
+  }
+}

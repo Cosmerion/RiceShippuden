@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rojo init:*)",
+      "Bash(rojo syncback:*)",
+      "Bash(rojo --help)"
+    ]
+  }
+}

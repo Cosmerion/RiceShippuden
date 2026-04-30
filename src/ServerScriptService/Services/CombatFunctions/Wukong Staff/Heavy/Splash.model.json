@@ -1,0 +1,12 @@
+{
+  "className": "Sound",
+  "properties": {
+    "AcousticSimulationEnabled": {
+      "Bool": true
+    },
+    "RollOffMaxDistance": 150.0,
+    "RollOffMinDistance": 5.0,
+    "Volume": 2.0,
+    "AudioContent": "rbxasset://sounds/impact_water.mp3"
+  }
+}

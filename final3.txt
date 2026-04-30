@@ -1,0 +1,5 @@
+src/server/combat/Crystallization.ts(153,20): error TS1005: ';' expected.
+src/server/combat/Crystallization.ts(410,21): error TS1005: ';' expected.
+src/server/combat/Crystallization.ts(553,18): error TS1005: ';' expected.
+src/server/combat/Kunai.ts(204,123): error TS1005: ')' expected.
+src/server/combat/Kunai.ts(451,119): error TS1005: ')' expected.

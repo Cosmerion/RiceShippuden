@@ -1,0 +1,10 @@
+{
+  "className": "Sound",
+  "properties": {
+    "AcousticSimulationEnabled": {
+      "Bool": true
+    },
+    "RollOffMaxDistance": 300.0,
+    "AudioContent": "http://www.roblox.com/asset/?id=147722165"
+  }
+}

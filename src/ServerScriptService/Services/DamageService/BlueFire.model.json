@@ -1,0 +1,109 @@
+{
+  "className": "ParticleEmitter",
+  "properties": {
+    "FlipbookBlendFrames": {
+      "Bool": true
+    },
+    "Rate": 3.5,
+    "RotSpeed": {
+      "NumberRange": [
+        -200.0,
+        200.0
+      ]
+    },
+    "SpreadAngle": [
+      360.0,
+      -360.0
+    ],
+    "Rotation": {
+      "NumberRange": [
+        -180.0,
+        180.0
+      ]
+    },
+    "Speed": {
+      "NumberRange": [
+        1.0,
+        1.0
+      ]
+    },
+    "Texture": "rbxassetid://242911609",
+    "Size": {
+      "NumberSequence": {
+        "keypoints": [
+          {
+            "time": 0.0,
+            "value": 0.0,
+            "envelope": 0.0
+          },
+          {
+            "time": 0.5,
+            "value": 1.5,
+            "envelope": 0.0
+          },
+          {
+            "time": 1.0,
+            "value": 2.0,
+            "envelope": 0.0
+          }
+        ]
+      }
+    },
+    "LockedToPart": true,
+    "Acceleration": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "Lifetime": {
+      "NumberRange": [
+        1.5,
+        1.5
+      ]
+    },
+    "Transparency": {
+      "NumberSequence": {
+        "keypoints": [
+          {
+            "time": 0.0,
+            "value": 0.0,
+            "envelope": 0.0
+          },
+          {
+            "time": 1.0,
+            "value": 1.0,
+            "envelope": 0.0
+          }
+        ]
+      }
+    },
+    "Color": {
+      "ColorSequence": {
+        "keypoints": [
+          {
+            "time": 0.0,
+            "color": [
+              0.0,
+              0.38431373,
+              1.0
+            ]
+          },
+          {
+            "time": 1.0,
+            "color": [
+              0.0,
+              0.26666668,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "LightEmission": 0.6499999761581421,
+    "ZOffset": 1.0
+  },
+  "attributes": {
+    "EmitCount": 0.0,
+    "EmitDelay": 0.0
+  }
+}

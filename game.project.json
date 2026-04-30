@@ -1,0 +1,203 @@
+{
+	"name": "RiceShippuden",
+	"tree": {
+		"$className": "DataModel",
+
+		"ServerScriptService": {
+			"$className": "ServerScriptService",
+			"TS": {
+				"$path": "out/server"
+			}
+		},
+
+		"ServerStorage": {
+			"$className": "ServerStorage",
+
+			"DamageAssets": {
+				"$path": "src/ServerScriptService/Services/DamageService"
+			},
+
+			"ExplosionAssets": {
+				"$path": "src/ServerScriptService/Services/ExplosionService"
+			},
+
+			"DebrisAssets": {
+				"$path": "src/ServerScriptService/Services/DebrisService"
+			},
+
+			"CombatAssets": {
+				"$path": "src/ServerScriptService/Services/CombatFunctions"
+			},
+
+			"NPCAssets": {
+				"$className": "Folder",
+				"Animations": {
+					"$path": "src/ServerScriptService/NPC Handler/Animations"
+				},
+				"BaseNPC": {
+					"$path": "src/ServerScriptService/NPC Handler/BaseNPC.rbxm"
+				},
+				"NewMaho": {
+					"$path": "src/ServerScriptService/NPC Handler/NewMaho.rbxm"
+				}
+			},
+
+			"MalevolentShrineAssets": {
+				"$path": "src/ServerScriptService/MalevolentShrine/Assets"
+			},
+
+			"MahoragaAssets": {
+				"$path": "src/ServerScriptService/MahoragaScripts/mahoritual"
+			},
+
+			"RankDummyAssets": {
+				"$className": "Folder",
+				"Animate": {
+					"$path": "src/ServerScriptService/DevStuff/RankDummies/Animate"
+				},
+				"BodyColors": {
+					"$path": "src/ServerScriptService/DevStuff/RankDummies/Stats/Body Colors.rbxm"
+				}
+			}
+		},
+
+		"ReplicatedStorage": {
+			"$className": "ReplicatedStorage",
+			"rbxts_include": {
+				"$path": "include",
+				"RuntimeLib": {
+					"$path": "include/RuntimeLib.lua"
+				},
+				"node_modules": {
+					"$className": "Folder",
+					"@flamework": {
+						"$path": "node_modules/@flamework"
+					},
+					"@rbxts": {
+						"$path": "node_modules/@rbxts"
+					}
+				}
+			},
+			"TS": {
+				"$path": "out/shared"
+			},
+
+			"NamePicker": {
+				"$path": "src/ServerScriptService/PlayerInteraction/ChooseName/NamePicker.rbxm"
+			},
+
+			"KamuiDimension": {
+				"$path": "src/ServerScriptService/Map/InsertKamui/KamuiDimension.rbxm"
+			},
+
+			"Load": {
+				"$path": "src/ServerScriptService/LoadingSystem/Load.rbxm"
+			},
+
+			"KitchenGui": {
+				"$path": "src/ServerScriptService/PlayerInteraction/Apartments/ApartmentHandler/KitchenGui.rbxm"
+			},
+
+			"SleepingEffects": {
+				"$path": "src/ServerScriptService/PlayerInteraction/Apartments/ApartmentHandler/SleepingEffects.rbxm"
+			},
+
+			"NormalModGui": {
+				"$path": "src/ServerScriptService/DevStuff/ModGuiHandler/NormalModGui.rbxm"
+			},
+
+			"OwnerModGui": {
+				"$path": "src/ServerScriptService/DevStuff/ModGuiHandler/OwnerModGui.rbxm"
+			},
+
+			"givejutsu:D": {
+				"$path": "src/ServerScriptService/DevStuff/GiveCoolGui/givejutsu.rbxm"
+			},
+
+			"AkatTarget": {
+				"$path": "src/ServerScriptService/PlayerInteraction/Akatsuki/AkatTarget.rbxm"
+			},
+
+			"AkatHunt": {
+				"$path": "src/ServerScriptService/PlayerInteraction/Akatsuki/Hunt.rbxm"
+			},
+
+			"ShopTemplate": {
+				"$path": "src/ServerScriptService/PlayerInteraction/Economy/EconomyManager/ShopTemplate.rbxm"
+			},
+
+			"EconomyGui": {
+				"$path": "src/ServerScriptService/PlayerInteraction/Economy/EconomyGui/EconomyGui.rbxm"
+			},
+
+			"GiveGui": {
+				"$path": "src/ServerScriptService/PlayerInteraction/Economy/EconomyGui/GiveGui.rbxm"
+			},
+
+			"ResearchBar": {
+				"$path": "src/ServerScriptService/PlayerInteraction/Economy/EconomyGui/ResearchBar.rbxm"
+			},
+
+			"ScrollGui": {
+				"$path": "src/ServerScriptService/PlayerInteraction/Economy/EconomyGui/Scroll.rbxm"
+			},
+
+			"Alert": {
+				"$path": "src/ServerScriptService/PlayerInteraction/Economy/EconomyGui/Alert.rbxm"
+			},
+
+			"FarmModels": {
+				"$path": "src/ServerScriptService/PlayerInteraction/FarmHandler/PlantModels"
+			},
+
+			"EmoteAssets": {
+				"$className": "Folder",
+				"ClownBalls": {
+					"$path": "src/ServerScriptService/PlayerInteraction/Emotes/Clown/Balls"
+				},
+				"SpitAttachment": {
+					"$path": "src/ServerScriptService/PlayerInteraction/Emotes/Spit/AttachmentPart.rbxm"
+				}
+			},
+
+			"VortexAsset": {
+				"$path": "src/ServerScriptService/Events/TimeRevertHandler/Vortex.rbxm"
+			},
+
+			"DefaultHitbox": {
+				"$path": "src/ServerScriptService/Hitboxes/DefaultHitbox.rbxm"
+			}
+		},
+
+		"StarterPlayer": {
+			"$properties": {
+				"CameraMaxZoomDistance": 30.0,
+				"GameSettingsAvatar": "R6"
+			},
+
+			"StarterCharacter": {
+				"$path": "src/StarterPlayer/StarterCharacter.rbxm"
+			},
+
+			"StarterPlayerScripts": {
+				"$className": "StarterPlayerScripts",
+				"TS": {
+					"$path": "out/client"
+				},
+				"LegacyScripts": {
+					"$path": "src/StarterPlayer/StarterPlayerScripts.rbxm"
+				}
+			},
+
+			"StarterCharacterScripts": {
+				"$className": "StarterCharacterScripts",
+				"TS": {
+					"$path": "out/client/character"
+				},
+				"LegacyScripts": {
+					"$path": "src/StarterPlayer/StarterCharacterScripts.rbxm"
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,8 @@
+﻿src/server/combat/CrowPuppet.ts(762,1): error TS1128: Declaration or statement expected.
+src/server/combat/SwordOfKusanagi.ts(45,124): error TS1005: ',' expected.
+src/server/combat/SwordOfKusanagi.ts(45,129): error TS1005: ',' expected.
+src/server/combat/SwordOfKusanagi.ts(45,130): error TS1109: Expression expected.
+src/server/combat/SwordOfKusanagi.ts(611,2): error TS1128: Declaration or statement expected.
+src/server/combat/SwordOfKusanagi.ts(652,1): error TS1128: Declaration or statement expected.
+src/server/combat/WukongStaff.ts(684,1): error TS1128: Declaration or statement expected.
+src/server/combat/Yeti.ts(629,1): error TS1128: Declaration or statement expected.

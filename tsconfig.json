@@ -1,0 +1,32 @@
+{
+	"compilerOptions": {
+		"allowSyntheticDefaultImports": true,
+		"jsx": "react",
+		"jsxFragmentFactory": "Roact.Fragment",
+		"jsxFactory": "Roact.createElement",
+		"module": "commonjs",
+		"moduleResolution": "node",
+		"moduleDetection": "force",
+		"noLib": true,
+		"resolveJsonModule": true,
+		"experimentalDecorators": true,
+		"emitDecoratorMetadata": true,
+		"strict": true,
+		"rootDir": "src",
+		"outDir": "out",
+		"baseUrl": "src",
+		"downlevelIteration": true,
+		"typeRoots": [
+			"node_modules/@rbxts",
+			"node_modules/@flamework"
+		],
+		"types": [
+			"types"
+		]
+	},
+	"flamework": {
+		"addPaths": [
+			"src"
+		]
+	}
+}

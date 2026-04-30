@@ -1,0 +1,62 @@
+src/server/services/CharacterMovementService.ts(426,122): error TS1005: ',' expected.
+src/server/services/CharacterMovementService.ts(426,126): error TS1005: ',' expected.
+src/server/services/CharacterMovementService.ts(426,129): error TS1005: ',' expected.
+src/server/services/CharacterMovementService.ts(426,138): error TS1005: ';' expected.
+src/server/services/CharacterMovementService.ts(427,5): error TS1109: Expression expected.
+src/server/services/CharacterMovementService.ts(497,4): error TS1068: Unexpected token. A constructor, method, accessor, or property was expected.
+src/server/services/CharacterMovementService.ts(505,2): error TS1128: Declaration or statement expected.
+src/server/services/CharacterMovementService.ts(505,20): error TS1005: ';' expected.
+src/server/services/CharacterMovementService.ts(506,9): error TS1005: ':' expected.
+src/server/services/CharacterMovementService.ts(506,48): error TS1005: ',' expected.
+src/server/services/CharacterMovementService.ts(508,9): error TS1005: ',' expected.
+src/server/services/CharacterMovementService.ts(555,5): error TS1005: ',' expected.
+src/server/services/CharacterMovementService.ts(564,2): error TS1128: Declaration or statement expected.
+src/server/services/CharacterMovementService.ts(564,22): error TS1005: ';' expected.
+src/server/services/CharacterMovementService.ts(565,9): error TS1005: ':' expected.
+src/server/services/CharacterMovementService.ts(565,50): error TS1005: ',' expected.
+src/server/services/CharacterMovementService.ts(567,9): error TS1005: ',' expected.
+src/server/services/CharacterMovementService.ts(573,5): error TS1005: ',' expected.
+src/server/services/CharacterMovementService.ts(582,2): error TS1128: Declaration or statement expected.
+src/server/services/CharacterMovementService.ts(582,22): error TS1005: ';' expected.
+src/server/services/CharacterMovementService.ts(583,9): error TS1005: ':' expected.
+src/server/services/CharacterMovementService.ts(583,50): error TS1005: ',' expected.
+src/server/services/CharacterMovementService.ts(585,9): error TS1005: ':' expected.
+src/server/services/CharacterMovementService.ts(585,95): error TS1005: ',' expected.
+src/server/services/CharacterMovementService.ts(587,9): error TS1005: ',' expected.
+src/server/services/CharacterMovementService.ts(603,5): error TS1005: ',' expected.
+src/server/services/CharacterMovementService.ts(613,2): error TS1128: Declaration or statement expected.
+src/server/services/CharacterMovementService.ts(615,2): error TS1128: Declaration or statement expected.
+src/server/services/CharacterMovementService.ts(615,32): error TS1005: ';' expected.
+src/server/services/CharacterMovementService.ts(616,9): error TS1005: ':' expected.
+src/server/services/CharacterMovementService.ts(616,66): error TS1005: ',' expected.
+src/server/services/CharacterMovementService.ts(620,9): error TS1005: ':' expected.
+src/server/services/CharacterMovementService.ts(622,47): error TS1005: ',' expected.
+src/server/services/CharacterMovementService.ts(624,9): error TS1005: ',' expected.
+src/server/services/CharacterMovementService.ts(658,5): error TS1005: ',' expected.
+src/server/services/CharacterMovementService.ts(660,10): error TS1005: ',' expected.
+src/server/services/CharacterMovementService.ts(662,5): error TS1005: ',' expected.
+src/server/services/CharacterMovementService.ts(671,2): error TS1128: Declaration or statement expected.
+src/server/services/CharacterMovementService.ts(671,24): error TS1005: ';' expected.
+src/server/services/CharacterMovementService.ts(672,9): error TS1005: ':' expected.
+src/server/services/CharacterMovementService.ts(672,52): error TS1005: ',' expected.
+src/server/services/CharacterMovementService.ts(674,9): error TS1005: ',' expected.
+src/server/services/CharacterMovementService.ts(737,5): error TS1005: ',' expected.
+src/server/services/CharacterMovementService.ts(739,1): error TS1128: Declaration or statement expected.
+src/server/services/EconomyGuiService.ts(18,35): error TS1005: ',' expected.
+src/server/services/EconomyGuiService.ts(18,36): error TS1136: Property assignment expected.
+src/server/services/EconomyGuiService.ts(19,34): error TS1005: ',' expected.
+src/server/services/EconomyGuiService.ts(19,35): error TS1136: Property assignment expected.
+src/server/services/EconomyGuiService.ts(20,36): error TS1005: ',' expected.
+src/server/services/EconomyGuiService.ts(20,37): error TS1136: Property assignment expected.
+src/server/services/EconomyGuiService.ts(21,41): error TS1005: ',' expected.
+src/server/services/EconomyGuiService.ts(21,42): error TS1136: Property assignment expected.
+src/server/services/EconomyGuiService.ts(22,37): error TS1005: ',' expected.
+src/server/services/EconomyGuiService.ts(22,38): error TS1136: Property assignment expected.
+src/server/services/EconomyGuiService.ts(23,36): error TS1005: ',' expected.
+src/server/services/EconomyGuiService.ts(23,37): error TS1136: Property assignment expected.
+src/server/services/EconomyGuiService.ts(24,38): error TS1005: ',' expected.
+src/server/services/EconomyGuiService.ts(24,39): error TS1136: Property assignment expected.
+src/server/services/EconomyGuiService.ts(25,37): error TS1005: ',' expected.
+src/server/services/EconomyGuiService.ts(25,38): error TS1136: Property assignment expected.
+src/server/services/EconomyGuiService.ts(26,32): error TS1005: ',' expected.
+src/server/services/EconomyGuiService.ts(26,33): error TS1136: Property assignment expected.

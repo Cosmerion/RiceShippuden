@@ -1,0 +1,11 @@
+src/server/combat/ChidoriPuppet.ts(115,34): error TS1005: ',' expected.
+src/server/combat/ChidoriPuppet.ts(289,35): error TS1005: ',' expected.
+src/server/combat/ChidoriPuppet.ts(519,33): error TS1005: ',' expected.
+src/server/combat/Hiramekarei.ts(96,54): error TS1005: ',' expected.
+src/server/combat/Masamune.ts(253,24): error TS1005: ',' expected.
+src/server/combat/Puppet.ts(144,34): error TS1005: ',' expected.
+src/server/combat/Puppet.ts(343,35): error TS1005: ',' expected.
+src/server/combat/Puppet.ts(636,33): error TS1005: ',' expected.
+src/server/combat/Puppet.ts(900,34): error TS1005: ',' expected.
+src/server/combat/Puppet.ts(1040,34): error TS1005: ',' expected.
+src/server/combat/Puppet.ts(1266,29): error TS1005: ',' expected.

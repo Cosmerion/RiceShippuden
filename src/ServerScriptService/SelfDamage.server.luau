@@ -1,0 +1,5 @@
+local DamageService = require(game.ServerScriptService:WaitForChild("Services").DamageService)
+game.ReplicatedStorage:WaitForChild("Remotes"):WaitForChild("SelfDamage").OnServerEvent:Connect(function(player, packet)
+	packet.damage = math.max(packet.damage, 0)
+	DamageService.damage(player.Character, player.Character, packet)
+end)

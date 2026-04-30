@@ -1,0 +1,11 @@
+{
+  "className": "Sound",
+  "properties": {
+    "AcousticSimulationEnabled": {
+      "Bool": true
+    },
+    "RollOffMaxDistance": 300.0,
+    "RollOffMinDistance": 5.0,
+    "AudioContent": "rbxassetid://2017482557"
+  }
+}

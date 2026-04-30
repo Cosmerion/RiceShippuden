@@ -1,0 +1,132 @@
+﻿src/server/combat/ChakraLongswords.ts(251,6): error TS1128: Declaration or statement expected.
+src/server/combat/ChakraLongswords.ts(251,14): error TS1128: Declaration or statement expected.
+src/server/combat/ChakraLongswords.ts(505,5): error TS1128: Declaration or statement expected.
+src/server/combat/ChakraLongswords.ts(505,13): error TS1128: Declaration or statement expected.
+src/server/combat/ChakraScalpel.ts(235,6): error TS1128: Declaration or statement expected.
+src/server/combat/ChakraScalpel.ts(235,14): error TS1128: Declaration or statement expected.
+src/server/combat/ChakraScalpel.ts(472,5): error TS1128: Declaration or statement expected.
+src/server/combat/ChakraScalpel.ts(472,13): error TS1128: Declaration or statement expected.
+src/server/combat/CloudCutter.ts(226,6): error TS1128: Declaration or statement expected.
+src/server/combat/CloudCutter.ts(226,14): error TS1128: Declaration or statement expected.
+src/server/combat/CloudCutter.ts(456,5): error TS1128: Declaration or statement expected.
+src/server/combat/CloudCutter.ts(456,13): error TS1128: Declaration or statement expected.
+src/server/combat/CrowPuppet.ts(279,6): error TS1128: Declaration or statement expected.
+src/server/combat/CrowPuppet.ts(279,14): error TS1128: Declaration or statement expected.
+src/server/combat/CrowPuppet.ts(595,5): error TS1128: Declaration or statement expected.
+src/server/combat/CrowPuppet.ts(595,13): error TS1128: Declaration or statement expected.
+src/server/combat/CrowPuppet.ts(762,1): error TS1128: Declaration or statement expected.
+src/server/combat/CrowPuppet.ts(823,17): error TS1005: '(' expected.
+src/server/combat/CrowPuppet.ts(823,59): error TS1005: ')' expected.
+src/server/combat/CrowPuppet.ts(850,4): error TS1128: Declaration or statement expected.
+src/server/combat/Crystallization.ts(231,6): error TS1128: Declaration or statement expected.
+src/server/combat/Crystallization.ts(231,14): error TS1128: Declaration or statement expected.
+src/server/combat/Crystallization.ts(468,5): error TS1128: Declaration or statement expected.
+src/server/combat/Crystallization.ts(468,13): error TS1128: Declaration or statement expected.
+src/server/combat/ElectricFists.ts(5,14): error TS1005: ',' expected.
+src/server/combat/ElectricKunai.ts(5,14): error TS1005: ',' expected.
+src/server/combat/ExecutionersBlade.ts(227,6): error TS1128: Declaration or statement expected.
+src/server/combat/ExecutionersBlade.ts(227,14): error TS1128: Declaration or statement expected.
+src/server/combat/ExecutionersBlade.ts(457,5): error TS1128: Declaration or statement expected.
+src/server/combat/ExecutionersBlade.ts(457,13): error TS1128: Declaration or statement expected.
+src/server/combat/Fist.ts(5,14): error TS1005: ',' expected.
+src/server/combat/FlameFists.ts(7,14): error TS1005: ',' expected.
+src/server/combat/FlamingKunai.ts(5,14): error TS1005: ',' expected.
+src/server/combat/HashiramasLongSword.ts(227,6): error TS1128: Declaration or statement expected.
+src/server/combat/HashiramasLongSword.ts(227,14): error TS1128: Declaration or statement expected.
+src/server/combat/HashiramasLongSword.ts(457,5): error TS1128: Declaration or statement expected.
+src/server/combat/HashiramasLongSword.ts(457,13): error TS1128: Declaration or statement expected.
+src/server/combat/Kunai.ts(5,14): error TS1005: ',' expected.
+src/server/combat/NanashakuJitte.ts(243,6): error TS1128: Declaration or statement expected.
+src/server/combat/NanashakuJitte.ts(243,14): error TS1128: Declaration or statement expected.
+src/server/combat/NanashakuJitte.ts(491,5): error TS1128: Declaration or statement expected.
+src/server/combat/NanashakuJitte.ts(491,13): error TS1128: Declaration or statement expected.
+src/server/combat/Nuibari.ts(261,6): error TS1128: Declaration or statement expected.
+src/server/combat/Nuibari.ts(261,14): error TS1128: Declaration or statement expected.
+src/server/combat/Nuibari.ts(520,5): error TS1128: Declaration or statement expected.
+src/server/combat/Nuibari.ts(520,13): error TS1128: Declaration or statement expected.
+src/server/combat/Pitchfork.ts(227,6): error TS1128: Declaration or statement expected.
+src/server/combat/Pitchfork.ts(227,14): error TS1128: Declaration or statement expected.
+src/server/combat/Pitchfork.ts(458,5): error TS1128: Declaration or statement expected.
+src/server/combat/Pitchfork.ts(458,13): error TS1128: Declaration or statement expected.
+src/server/combat/PoisonScythe.ts(228,6): error TS1128: Declaration or statement expected.
+src/server/combat/PoisonScythe.ts(228,14): error TS1128: Declaration or statement expected.
+src/server/combat/PoisonScythe.ts(460,5): error TS1128: Declaration or statement expected.
+src/server/combat/PoisonScythe.ts(460,13): error TS1128: Declaration or statement expected.
+src/server/combat/PuppetDuelist.ts(227,6): error TS1128: Declaration or statement expected.
+src/server/combat/PuppetDuelist.ts(227,14): error TS1128: Declaration or statement expected.
+src/server/combat/PuppetDuelist.ts(457,5): error TS1128: Declaration or statement expected.
+src/server/combat/PuppetDuelist.ts(457,13): error TS1128: Declaration or statement expected.
+src/server/combat/PuppetDuelistChidori.ts(227,6): error TS1128: Declaration or statement expected.
+src/server/combat/PuppetDuelistChidori.ts(227,14): error TS1128: Declaration or statement expected.
+src/server/combat/PuppetDuelistChidori.ts(457,5): error TS1128: Declaration or statement expected.
+src/server/combat/PuppetDuelistChidori.ts(457,13): error TS1128: Declaration or statement expected.
+src/server/combat/Ragnarok.ts(235,6): error TS1128: Declaration or statement expected.
+src/server/combat/Ragnarok.ts(235,14): error TS1128: Declaration or statement expected.
+src/server/combat/Ragnarok.ts(465,5): error TS1128: Declaration or statement expected.
+src/server/combat/Ragnarok.ts(465,13): error TS1128: Declaration or statement expected.
+src/server/combat/RainScythe.ts(235,6): error TS1128: Declaration or statement expected.
+src/server/combat/RainScythe.ts(235,14): error TS1128: Declaration or statement expected.
+src/server/combat/RainScythe.ts(465,5): error TS1128: Declaration or statement expected.
+src/server/combat/RainScythe.ts(465,13): error TS1128: Declaration or statement expected.
+src/server/combat/Samehada.ts(251,6): error TS1128: Declaration or statement expected.
+src/server/combat/Samehada.ts(251,14): error TS1128: Declaration or statement expected.
+src/server/combat/Samehada.ts(505,5): error TS1128: Declaration or statement expected.
+src/server/combat/Samehada.ts(505,13): error TS1128: Declaration or statement expected.
+src/server/combat/Shichiseiken.ts(227,6): error TS1128: Declaration or statement expected.
+src/server/combat/Shichiseiken.ts(227,14): error TS1128: Declaration or statement expected.
+src/server/combat/Shichiseiken.ts(457,5): error TS1128: Declaration or statement expected.
+src/server/combat/Shichiseiken.ts(457,13): error TS1128: Declaration or statement expected.
+src/server/combat/ShoScythe.ts(227,6): error TS1128: Declaration or statement expected.
+src/server/combat/ShoScythe.ts(227,14): error TS1128: Declaration or statement expected.
+src/server/combat/ShoScythe.ts(458,5): error TS1128: Declaration or statement expected.
+src/server/combat/ShoScythe.ts(458,13): error TS1128: Declaration or statement expected.
+src/server/combat/SnowflakeChakrams.ts(239,6): error TS1128: Declaration or statement expected.
+src/server/combat/SnowflakeChakrams.ts(239,14): error TS1128: Declaration or statement expected.
+src/server/combat/SnowflakeChakrams.ts(477,5): error TS1128: Declaration or statement expected.
+src/server/combat/SnowflakeChakrams.ts(477,13): error TS1128: Declaration or statement expected.
+src/server/combat/SSpear.ts(228,6): error TS1128: Declaration or statement expected.
+src/server/combat/SSpear.ts(228,14): error TS1128: Declaration or statement expected.
+src/server/combat/SSpear.ts(460,5): error TS1128: Declaration or statement expected.
+src/server/combat/SSpear.ts(460,13): error TS1128: Declaration or statement expected.
+src/server/combat/SwordOfKusanagi.ts(45,49): error TS1005: ',' expected.
+src/server/combat/SwordOfKusanagi.ts(45,63): error TS1005: ',' expected.
+src/server/combat/SwordOfKusanagi.ts(45,124): error TS1005: ';' expected.
+src/server/combat/SwordOfKusanagi.ts(177,3): error TS1434: Unexpected keyword or identifier.
+src/server/combat/SwordOfKusanagi.ts(193,50): error TS1005: ',' expected.
+src/server/combat/SwordOfKusanagi.ts(193,64): error TS1005: ',' expected.
+src/server/combat/SwordOfKusanagi.ts(222,7): error TS1128: Declaration or statement expected.
+src/server/combat/SwordOfKusanagi.ts(222,15): error TS1128: Declaration or statement expected.
+src/server/combat/SwordOfKusanagi.ts(459,2): error TS1434: Unexpected keyword or identifier.
+src/server/combat/SwordOfKusanagi.ts(464,49): error TS1005: ',' expected.
+src/server/combat/SwordOfKusanagi.ts(464,63): error TS1005: ',' expected.
+src/server/combat/SwordOfKusanagi.ts(490,6): error TS1128: Declaration or statement expected.
+src/server/combat/SwordOfKusanagi.ts(490,14): error TS1128: Declaration or statement expected.
+src/server/combat/SwordOfKusanagi.ts(611,2): error TS1128: Declaration or statement expected.
+src/server/combat/SwordOfKusanagi.ts(652,1): error TS1128: Declaration or statement expected.
+src/server/combat/SwordOfKusanagi.ts(674,59): error TS1005: ',' expected.
+src/server/combat/SwordOfKusanagi.ts(674,73): error TS1005: ',' expected.
+src/server/combat/WeakerBlackRod.ts(226,6): error TS1128: Declaration or statement expected.
+src/server/combat/WeakerBlackRod.ts(226,14): error TS1128: Declaration or statement expected.
+src/server/combat/WeakerBlackRod.ts(456,5): error TS1128: Declaration or statement expected.
+src/server/combat/WeakerBlackRod.ts(456,13): error TS1128: Declaration or statement expected.
+src/server/combat/WukongStaff.ts(228,6): error TS1128: Declaration or statement expected.
+src/server/combat/WukongStaff.ts(228,14): error TS1128: Declaration or statement expected.
+src/server/combat/WukongStaff.ts(519,5): error TS1128: Declaration or statement expected.
+src/server/combat/WukongStaff.ts(519,13): error TS1128: Declaration or statement expected.
+src/server/combat/WukongStaff.ts(684,1): error TS1128: Declaration or statement expected.
+src/server/combat/WukongStaff.ts(745,17): error TS1005: '(' expected.
+src/server/combat/WukongStaff.ts(745,59): error TS1005: ')' expected.
+src/server/combat/WukongStaff.ts(772,4): error TS1128: Declaration or statement expected.
+src/server/combat/XiBlades.ts(227,6): error TS1128: Declaration or statement expected.
+src/server/combat/XiBlades.ts(227,14): error TS1128: Declaration or statement expected.
+src/server/combat/XiBlades.ts(458,5): error TS1128: Declaration or statement expected.
+src/server/combat/XiBlades.ts(458,13): error TS1128: Declaration or statement expected.
+src/server/combat/XiTanto.ts(233,6): error TS1128: Declaration or statement expected.
+src/server/combat/XiTanto.ts(233,14): error TS1128: Declaration or statement expected.
+src/server/combat/XiTanto.ts(470,5): error TS1128: Declaration or statement expected.
+src/server/combat/XiTanto.ts(470,13): error TS1128: Declaration or statement expected.
+src/server/combat/Yeti.ts(222,6): error TS1128: Declaration or statement expected.
+src/server/combat/Yeti.ts(222,14): error TS1128: Declaration or statement expected.
+src/server/combat/Yeti.ts(500,5): error TS1128: Declaration or statement expected.
+src/server/combat/Yeti.ts(500,13): error TS1128: Declaration or statement expected.
+src/server/combat/Yeti.ts(629,1): error TS1128: Declaration or statement expected.

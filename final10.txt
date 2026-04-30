@@ -1,0 +1,791 @@
+node_modules/@rbxts/compiler-types/types/Iterable.d.ts(35,11): error TS2317: Global type 'AsyncIterable' must have 3 type parameter(s).
+node_modules/@rbxts/compiler-types/types/Iterable.d.ts(39,11): error TS2317: Global type 'Iterable' must have 3 type parameter(s).
+node_modules/@rbxts/compiler-types/types/Iterable.d.ts(43,11): error TS2317: Global type 'AsyncIterableIterator' must have 3 type parameter(s).
+node_modules/@rbxts/compiler-types/types/Iterable.d.ts(47,11): error TS2317: Global type 'IterableIterator' must have 3 type parameter(s).
+node_modules/@rbxts/profileservice/globals.d.ts(1,37): error TS2307: Cannot find module './profileVersionQuery' or its corresponding type declarations.
+node_modules/@rbxts/types/include/generated/None.d.ts(796,96): error TS2344: Type 'T' does not satisfy the constraint 'Instance'.
+  Type 'RBXObject' is missing the following properties from type 'Instance': _nominal_Instance, Archivable, Capabilities, Name, and 40 more.
+node_modules/@rbxts/types/include/generated/None.d.ts(7574,82): error TS2304: Cannot find name 'CollectionHandle'.
+src/server/combat/Ace.ts(5,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/Ace.ts(165,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Ace.ts(405,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Ace.ts(542,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/BlackRod.ts(257,83): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/BlackRod.ts(460,40): error TS2339: Property 'Value' does not exist on type 'Instance'.
+src/server/combat/BlackRod.ts(465,37): error TS2339: Property 'Value' does not exist on type 'Instance'.
+src/server/combat/BlackRod.ts(474,41): error TS2339: Property 'Value' does not exist on type 'Instance'.
+src/server/combat/BlackRod.ts(486,37): error TS2339: Property 'Value' does not exist on type 'Instance'.
+src/server/combat/BlackRod.ts(534,84): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/BlackRod.ts(692,61): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/BoneSword.ts(4,30): error TS2307: Cannot find module 'server/services/ParryService' or its corresponding type declarations.
+src/server/combat/BoneSword.ts(6,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/BoneSword.ts(121,74): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/BoneSword.ts(305,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/BoneSword.ts(555,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/BoneSword.ts(650,40): error TS2551: Property 'HitBox' does not exist on type 'AttackService'. Did you mean 'hitBox'?
+src/server/combat/BoneSword.ts(722,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/BubbleTrident.ts(268,84): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/BubbleTrident.ts(582,69): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/BubbleTrident.ts(740,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ChakraBlades.ts(167,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ChakraBlades.ts(320,76): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/ChakraBlades.ts(324,80): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/ChakraBlades.ts(417,105): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ChakraBlades.ts(583,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ChakraLongswords.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/ChakraLongswords.ts(10,23): error TS2532: Object is possibly 'undefined'.
+src/server/combat/ChakraLongswords.ts(10,114): error TS2339: Property 'CombatFunctions' does not exist on type 'Instance'.
+src/server/combat/ChakraLongswords.ts(114,25): error TS2349: This expression is not callable.
+  Type 'TweenInfo' has no call signatures.
+src/server/combat/ChakraLongswords.ts(156,5): error TS2322: Type 'boolean' is not assignable to type 'CFrame'.
+src/server/combat/ChakraLongswords.ts(156,54): error TS2349: This expression is not callable.
+  Type 'CFrame' has no call signatures.
+src/server/combat/ChakraLongswords.ts(177,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ChakraLongswords.ts(357,9): error TS2322: Type 'Instance | undefined' is not assignable to type 'BodyVelocity | undefined'.
+  Type 'Instance' is missing the following properties from type 'BodyVelocity': _nominal_BodyVelocity, MaxForce, P, Velocity, and 3 more.
+src/server/combat/ChakraLongswords.ts(358,9): error TS18048: 'bv1' is possibly 'undefined'.
+src/server/combat/ChakraLongswords.ts(358,13): error TS2339: Property 'Time' does not exist on type 'BodyVelocity'.
+src/server/combat/ChakraLongswords.ts(429,5): error TS2322: Type 'boolean' is not assignable to type 'CFrame'.
+src/server/combat/ChakraLongswords.ts(429,54): error TS2349: This expression is not callable.
+  Type 'CFrame' has no call signatures.
+src/server/combat/ChakraLongswords.ts(450,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ChakraLongswords.ts(560,5): error TS18046: 'Parry' is of type 'unknown'.
+src/server/combat/ChakraLongswords.ts(573,9): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/ChakraLongswords.ts(575,5): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/ChakraLongswords.ts(616,5): error TS2322: Type 'boolean' is not assignable to type 'CFrame'.
+src/server/combat/ChakraLongswords.ts(616,54): error TS2349: This expression is not callable.
+  Type 'CFrame' has no call signatures.
+src/server/combat/ChakraLongswords.ts(637,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ChakraLongswords.ts(724,10): error TS2339: Property 'task' does not exist on type 'typeof task'.
+src/server/combat/ChakraScalpel.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/ChakraScalpel.ts(21,14): error TS2339: Property 'Chakra' does not exist on type 'Folder'.
+src/server/combat/ChakraScalpel.ts(113,25): error TS2349: This expression is not callable.
+  Type 'TweenInfo' has no call signatures.
+src/server/combat/ChakraScalpel.ts(160,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ChakraScalpel.ts(340,9): error TS2322: Type 'Instance | undefined' is not assignable to type 'BodyVelocity | undefined'.
+  Type 'Instance' is missing the following properties from type 'BodyVelocity': _nominal_BodyVelocity, MaxForce, P, Velocity, and 3 more.
+src/server/combat/ChakraScalpel.ts(341,9): error TS18048: 'bv1' is possibly 'undefined'.
+src/server/combat/ChakraScalpel.ts(341,13): error TS2339: Property 'Time' does not exist on type 'BodyVelocity'.
+src/server/combat/ChakraScalpel.ts(416,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ChakraScalpel.ts(513,9): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/ChakraScalpel.ts(515,5): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/ChakraScalpel.ts(560,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ChidoriPuppet.ts(5,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/ChidoriPuppet.ts(187,69): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ChidoriPuppet.ts(339,51): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/ChidoriPuppet.ts(345,52): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/ChidoriPuppet.ts(436,68): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ChidoriPuppet.ts(572,61): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Cleaver.ts(5,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/Cleaver.ts(119,76): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Cleaver.ts(301,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Cleaver.ts(561,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Cleaver.ts(735,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/CloudCutter.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/CloudCutter.ts(112,25): error TS2349: This expression is not callable.
+  Type 'TweenInfo' has no call signatures.
+src/server/combat/CloudCutter.ts(151,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/CloudCutter.ts(331,9): error TS2322: Type 'Instance | undefined' is not assignable to type 'BodyVelocity | undefined'.
+  Type 'Instance' is missing the following properties from type 'BodyVelocity': _nominal_BodyVelocity, MaxForce, P, Velocity, and 3 more.
+src/server/combat/CloudCutter.ts(332,9): error TS18048: 'bv1' is possibly 'undefined'.
+src/server/combat/CloudCutter.ts(332,13): error TS2339: Property 'Time' does not exist on type 'BodyVelocity'.
+src/server/combat/CloudCutter.ts(400,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/CloudCutter.ts(497,9): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/CloudCutter.ts(499,5): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/CloudCutter.ts(537,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/CombatUtil.ts(21,1): error TS1030: 'export' modifier already seen.
+src/server/combat/CombatUtil.ts(66,2): error TS2304: Cannot find name 'debrisAddItem'.
+src/server/combat/CombatUtil.ts(86,2): error TS2304: Cannot find name 'debrisAddItem'.
+src/server/combat/CombatUtil.ts(107,2): error TS2304: Cannot find name 'debrisAddItem'.
+src/server/combat/CombatUtil.ts(113,2): error TS2304: Cannot find name 'debrisAddItem'.
+src/server/combat/CombatUtil.ts(119,2): error TS2304: Cannot find name 'debrisAddItem'.
+src/server/combat/CombatUtil.ts(162,3): error TS2304: Cannot find name 'debrisAddItem'.
+src/server/combat/CrowPuppet.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/CrowPuppet.ts(17,20): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type 'Players'.
+src/server/combat/CrowPuppet.ts(25,19): error TS2532: Object is possibly 'undefined'.
+src/server/combat/CrowPuppet.ts(25,65): error TS2339: Property 'Character' does not exist on type 'Instance'.
+src/server/combat/CrowPuppet.ts(38,10): error TS2451: Cannot redeclare block-scoped variable 'airCDVal'.
+src/server/combat/CrowPuppet.ts(43,10): error TS2451: Cannot redeclare block-scoped variable 'airCDVal'.
+src/server/combat/CrowPuppet.ts(128,25): error TS2349: This expression is not callable.
+  Type 'TweenInfo' has no call signatures.
+src/server/combat/CrowPuppet.ts(181,30): error TS2532: Object is possibly 'undefined'.
+src/server/combat/CrowPuppet.ts(181,75): error TS2339: Property 'Rank' does not exist on type 'Instance'.
+src/server/combat/CrowPuppet.ts(188,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/CrowPuppet.ts(403,9): error TS2322: Type 'Instance | undefined' is not assignable to type 'BodyVelocity | undefined'.
+  Type 'Instance' is missing the following properties from type 'BodyVelocity': _nominal_BodyVelocity, MaxForce, P, Velocity, and 3 more.
+src/server/combat/CrowPuppet.ts(404,9): error TS18048: 'bv1' is possibly 'undefined'.
+src/server/combat/CrowPuppet.ts(404,13): error TS2339: Property 'Time' does not exist on type 'BodyVelocity'.
+src/server/combat/CrowPuppet.ts(481,31): error TS2532: Object is possibly 'undefined'.
+src/server/combat/CrowPuppet.ts(481,76): error TS2339: Property 'Rank' does not exist on type 'Instance'.
+src/server/combat/CrowPuppet.ts(488,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/CrowPuppet.ts(504,23): error TS7006: Parameter 'position' implicitly has an 'any' type.
+src/server/combat/CrowPuppet.ts(520,10): error TS2695: Left side of comma operator is unused and has no side effects.
+src/server/combat/CrowPuppet.ts(524,7): error TS2461: Type 'boolean' is not an array type.
+src/server/combat/CrowPuppet.ts(529,29): error TS2339: Property 'Assets' does not exist on type 'ServerStorage'.
+src/server/combat/CrowPuppet.ts(533,5): error TS2349: This expression is not callable.
+  Type 'thread' has no call signatures.
+src/server/combat/CrowPuppet.ts(658,9): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/CrowPuppet.ts(660,5): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/CrowPuppet.ts(686,19): error TS2532: Object is possibly 'undefined'.
+src/server/combat/CrowPuppet.ts(686,51): error TS2339: Property 'Value' does not exist on type 'Instance'.
+src/server/combat/CrowPuppet.ts(720,28): error TS2532: Object is possibly 'undefined'.
+src/server/combat/CrowPuppet.ts(720,73): error TS2339: Property 'Rank' does not exist on type 'Instance'.
+src/server/combat/CrowPuppet.ts(727,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/CrystalKeyblade.ts(211,39): error TS2345: Argument of type 'Instance' is not assignable to parameter of type 'Model'.
+  Type 'Instance' is missing the following properties from type 'Model': _nominal_Model, ModelStreamingMode, PrimaryPart, WorldPivot, and 20 more.
+src/server/combat/CrystalKeyblade.ts(211,63): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/CrystalKeyblade.ts(444,40): error TS2345: Argument of type 'Instance' is not assignable to parameter of type 'Model'.
+  Type 'Instance' is missing the following properties from type 'Model': _nominal_Model, ModelStreamingMode, PrimaryPart, WorldPivot, and 20 more.
+src/server/combat/CrystalKeyblade.ts(444,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/CrystalKeyblade.ts(574,61): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Crystallization.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/Crystallization.ts(112,25): error TS2349: This expression is not callable.
+  Type 'TweenInfo' has no call signatures.
+src/server/combat/Crystallization.ts(153,15): error TS2339: Property 'bleed' does not exist on type '{ element: string; typee: string; damage: number; stun: number; speed: number; knockback: BodyVelocity; knockbackduration: number; blockable: boolean; blockbreak: boolean; ragdoll: boolean; behind: boolean; customanim: string; speedset: number; }'.
+src/server/combat/Crystallization.ts(156,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Crystallization.ts(336,9): error TS2322: Type 'Instance | undefined' is not assignable to type 'BodyVelocity | undefined'.
+  Type 'Instance' is missing the following properties from type 'BodyVelocity': _nominal_BodyVelocity, MaxForce, P, Velocity, and 3 more.
+src/server/combat/Crystallization.ts(337,9): error TS18048: 'bv1' is possibly 'undefined'.
+src/server/combat/Crystallization.ts(337,13): error TS2339: Property 'Time' does not exist on type 'BodyVelocity'.
+src/server/combat/Crystallization.ts(409,16): error TS2339: Property 'bleed' does not exist on type '{ element: string; typee: string; damage: number; stun: number; speed: number; knockback: BodyVelocity; knockbackduration: number; blockable: boolean; blockbreak: boolean; ragdoll: boolean; behind: any; customanim: string | undefined; speedset: number; }'.
+src/server/combat/Crystallization.ts(412,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Crystallization.ts(509,9): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/Crystallization.ts(511,5): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/Crystallization.ts(552,13): error TS2339: Property 'bleed' does not exist on type '{ element: string; typee: string; damage: number; stun: number; speed: number; knockback: BodyVelocity; knockbackduration: number; blockable: boolean; blockbreak: boolean; ragdoll: boolean; behind: any; customanim: string | undefined; speedset: number; }'.
+src/server/combat/Crystallization.ts(556,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Durendal.ts(158,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Durendal.ts(314,76): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/Durendal.ts(318,80): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/Durendal.ts(411,105): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Durendal.ts(575,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ElectricFists.ts(4,29): error TS2307: Cannot find module 'server/combat/KatanaParry' or its corresponding type declarations.
+src/server/combat/ElectricFists.ts(7,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/ElectricFists.ts(32,45): error TS2352: Conversion of type 'Instance' to type 'string' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+src/server/combat/ElectricFists.ts(46,41): error TS2352: Conversion of type 'Instance | undefined' to type 'string' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type 'Instance' is not comparable to type 'string'.
+src/server/combat/ElectricFists.ts(260,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ElectricFists.ts(447,36): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/ElectricFists.ts(454,40): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/ElectricFists.ts(602,105): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ElectricFists.ts(866,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ElectricFists.ts(917,45): error TS2352: Conversion of type 'Instance' to type 'string' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+src/server/combat/ElectricFists.ts(931,41): error TS2352: Conversion of type 'Instance | undefined' to type 'string' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type 'Instance' is not comparable to type 'string'.
+src/server/combat/ElectricFists.ts(1143,77): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ElectricFists.ts(1414,105): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ElectricFists.ts(1429,10): error TS2693: 'Players' only refers to a type, but is being used as a value here.
+src/server/combat/ElectricFists.ts(1630,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ElectricFists.ts(1758,74): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ElectricKunai.ts(7,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/ElectricKunai.ts(110,25): error TS2693: 'RunService' only refers to a type, but is being used as a value here.
+src/server/combat/ElectricKunai.ts(181,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ElectricKunai.ts(284,28): error TS2693: 'RunService' only refers to a type, but is being used as a value here.
+src/server/combat/ElectricKunai.ts(322,93): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/ElectricKunai.ts(328,97): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/ElectricKunai.ts(449,105): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ElectricKunai.ts(531,18): error TS2693: 'RunService' only refers to a type, but is being used as a value here.
+src/server/combat/ElectricKunai.ts(586,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/EnchantedTanto.ts(5,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/EnchantedTanto.ts(164,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/EnchantedTanto.ts(402,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/EnchantedTanto.ts(538,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ExecutionersBlade.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/ExecutionersBlade.ts(113,25): error TS2349: This expression is not callable.
+  Type 'TweenInfo' has no call signatures.
+src/server/combat/ExecutionersBlade.ts(152,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ExecutionersBlade.ts(332,9): error TS2322: Type 'Instance | undefined' is not assignable to type 'BodyVelocity | undefined'.
+  Type 'Instance' is missing the following properties from type 'BodyVelocity': _nominal_BodyVelocity, MaxForce, P, Velocity, and 3 more.
+src/server/combat/ExecutionersBlade.ts(333,9): error TS18048: 'bv1' is possibly 'undefined'.
+src/server/combat/ExecutionersBlade.ts(333,13): error TS2339: Property 'Time' does not exist on type 'BodyVelocity'.
+src/server/combat/ExecutionersBlade.ts(401,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ExecutionersBlade.ts(498,9): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/ExecutionersBlade.ts(500,5): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/ExecutionersBlade.ts(538,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Fist.ts(4,29): error TS2307: Cannot find module 'server/combat/KatanaParry' or its corresponding type declarations.
+src/server/combat/Fist.ts(7,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/Fist.ts(21,33): error TS2693: 'Players' only refers to a type, but is being used as a value here.
+src/server/combat/Fist.ts(21,56): error TS2352: Conversion of type 'Instance' to type 'string' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+src/server/combat/Fist.ts(30,29): error TS2693: 'Players' only refers to a type, but is being used as a value here.
+src/server/combat/Fist.ts(30,52): error TS2352: Conversion of type 'Instance | undefined' to type 'string' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type 'Instance' is not comparable to type 'string'.
+src/server/combat/Fist.ts(222,86): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Fist.ts(660,40): error TS2551: Property 'HitBox' does not exist on type 'AttackService'. Did you mean 'hitBox'?
+src/server/combat/Fist.ts(746,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Fist.ts(784,33): error TS2693: 'Players' only refers to a type, but is being used as a value here.
+src/server/combat/Fist.ts(784,56): error TS2352: Conversion of type 'Instance' to type 'string' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+src/server/combat/Fist.ts(793,29): error TS2693: 'Players' only refers to a type, but is being used as a value here.
+src/server/combat/Fist.ts(793,52): error TS2352: Conversion of type 'Instance | undefined' to type 'string' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type 'Instance' is not comparable to type 'string'.
+src/server/combat/Fist.ts(934,44): error TS2551: Property 'HitBox' does not exist on type 'AttackService'. Did you mean 'hitBox'?
+src/server/combat/Fist.ts(989,77): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Fist.ts(1222,86): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Fist.ts(1234,10): error TS2693: 'Players' only refers to a type, but is being used as a value here.
+src/server/combat/Fist.ts(1347,40): error TS2551: Property 'HitBox' does not exist on type 'AttackService'. Did you mean 'hitBox'?
+src/server/combat/Fist.ts(1427,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/FlameFists.ts(6,29): error TS2307: Cannot find module 'server/combat/KatanaParry' or its corresponding type declarations.
+src/server/combat/FlameFists.ts(9,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/FlameFists.ts(34,45): error TS2352: Conversion of type 'Instance' to type 'string' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+src/server/combat/FlameFists.ts(48,41): error TS2352: Conversion of type 'Instance | undefined' to type 'string' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type 'Instance' is not comparable to type 'string'.
+src/server/combat/FlameFists.ts(148,25): error TS2693: 'RunService' only refers to a type, but is being used as a value here.
+src/server/combat/FlameFists.ts(255,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/FlameFists.ts(395,28): error TS2693: 'RunService' only refers to a type, but is being used as a value here.
+src/server/combat/FlameFists.ts(433,93): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/FlameFists.ts(439,97): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/FlameFists.ts(579,105): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/FlameFists.ts(731,18): error TS2693: 'RunService' only refers to a type, but is being used as a value here.
+src/server/combat/FlameFists.ts(835,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/FlameFists.ts(886,45): error TS2352: Conversion of type 'Instance' to type 'string' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+src/server/combat/FlameFists.ts(900,41): error TS2352: Conversion of type 'Instance | undefined' to type 'string' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type 'Instance' is not comparable to type 'string'.
+src/server/combat/FlameFists.ts(1030,23): error TS2693: 'RunService' only refers to a type, but is being used as a value here.
+src/server/combat/FlameFists.ts(1108,77): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/FlameFists.ts(1231,24): error TS2693: 'RunService' only refers to a type, but is being used as a value here.
+src/server/combat/FlameFists.ts(1265,38): error TS2693: 'RunService' only refers to a type, but is being used as a value here.
+src/server/combat/FlameFists.ts(1383,105): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/FlameFists.ts(1397,10): error TS2693: 'Players' only refers to a type, but is being used as a value here.
+src/server/combat/FlameFists.ts(1507,23): error TS2693: 'RunService' only refers to a type, but is being used as a value here.
+src/server/combat/FlameFists.ts(1596,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/FlameFists.ts(1723,74): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/FlamingKunai.ts(7,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/FlamingKunai.ts(110,25): error TS2693: 'RunService' only refers to a type, but is being used as a value here.
+src/server/combat/FlamingKunai.ts(187,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/FlamingKunai.ts(291,28): error TS2693: 'RunService' only refers to a type, but is being used as a value here.
+src/server/combat/FlamingKunai.ts(329,93): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/FlamingKunai.ts(335,97): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/FlamingKunai.ts(457,105): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/FlamingKunai.ts(540,18): error TS2693: 'RunService' only refers to a type, but is being used as a value here.
+src/server/combat/FlamingKunai.ts(595,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Garian.ts(4,30): error TS2307: Cannot find module 'server/services/ParryService' or its corresponding type declarations.
+src/server/combat/Garian.ts(6,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/Garian.ts(129,74): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Garian.ts(199,32): error TS2339: Property 'then' does not exist on type 'number'.
+src/server/combat/Garian.ts(403,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Garian.ts(665,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Garian.ts(758,40): error TS2551: Property 'HitBox' does not exist on type 'AttackService'. Did you mean 'hitBox'?
+src/server/combat/Garian.ts(825,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/GentleFist.ts(6,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/GentleFist.ts(98,74): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/GentleFist.ts(262,86): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/GentleFist.ts(527,86): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/GentleFist.ts(706,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Glock.ts(253,84): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Glock.ts(481,84): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Glock.ts(613,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Gunbai.ts(102,74): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Gunbai.ts(280,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Gunbai.ts(433,76): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/Gunbai.ts(437,80): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/Gunbai.ts(552,105): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Gunbai.ts(738,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/HashiramasLongSword.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/HashiramasLongSword.ts(113,25): error TS2349: This expression is not callable.
+  Type 'TweenInfo' has no call signatures.
+src/server/combat/HashiramasLongSword.ts(152,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/HashiramasLongSword.ts(332,9): error TS2322: Type 'Instance | undefined' is not assignable to type 'BodyVelocity | undefined'.
+  Type 'Instance' is missing the following properties from type 'BodyVelocity': _nominal_BodyVelocity, MaxForce, P, Velocity, and 3 more.
+src/server/combat/HashiramasLongSword.ts(333,9): error TS18048: 'bv1' is possibly 'undefined'.
+src/server/combat/HashiramasLongSword.ts(333,13): error TS2339: Property 'Time' does not exist on type 'BodyVelocity'.
+src/server/combat/HashiramasLongSword.ts(401,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/HashiramasLongSword.ts(498,9): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/HashiramasLongSword.ts(500,5): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/HashiramasLongSword.ts(538,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/HatakeKatana.ts(5,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/HatakeKatana.ts(225,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/HatakeKatana.ts(466,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/HatakeKatana.ts(600,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Hiramekarei.ts(4,30): error TS2307: Cannot find module 'server/services/ParryService' or its corresponding type declarations.
+src/server/combat/Hiramekarei.ts(157,86): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Hiramekarei.ts(327,39): error TS2345: Argument of type 'Instance' is not assignable to parameter of type 'Model'.
+  Type 'Instance' is missing the following properties from type 'Model': _nominal_Model, ModelStreamingMode, PrimaryPart, WorldPivot, and 20 more.
+src/server/combat/Hiramekarei.ts(327,63): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Hiramekarei.ts(470,59): error TS2345: Argument of type 'Instance' is not assignable to parameter of type 'Model'.
+  Type 'Instance' is missing the following properties from type 'Model': _nominal_Model, ModelStreamingMode, PrimaryPart, WorldPivot, and 20 more.
+src/server/combat/Hiramekarei.ts(475,58): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/Hiramekarei.ts(479,59): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/Hiramekarei.ts(559,40): error TS2345: Argument of type 'Instance' is not assignable to parameter of type 'Model'.
+  Type 'Instance' is missing the following properties from type 'Model': _nominal_Model, ModelStreamingMode, PrimaryPart, WorldPivot, and 20 more.
+src/server/combat/Hiramekarei.ts(559,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Hiramekarei.ts(713,61): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/IceSword.ts(229,39): error TS2345: Argument of type 'Instance' is not assignable to parameter of type 'Model'.
+  Type 'Instance' is missing the following properties from type 'Model': _nominal_Model, ModelStreamingMode, PrimaryPart, WorldPivot, and 20 more.
+src/server/combat/IceSword.ts(229,63): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/IceSword.ts(372,59): error TS2345: Argument of type 'Instance' is not assignable to parameter of type 'Model'.
+  Type 'Instance' is missing the following properties from type 'Model': _nominal_Model, ModelStreamingMode, PrimaryPart, WorldPivot, and 20 more.
+src/server/combat/IceSword.ts(378,58): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/IceSword.ts(382,59): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/IceSword.ts(468,40): error TS2345: Argument of type 'Instance' is not assignable to parameter of type 'Model'.
+  Type 'Instance' is missing the following properties from type 'Model': _nominal_Model, ModelStreamingMode, PrimaryPart, WorldPivot, and 20 more.
+src/server/combat/IceSword.ts(468,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/IceSword.ts(475,8): error TS2454: Variable 'airAttackingConn' is used before being assigned.
+src/server/combat/IceSword.ts(604,61): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Kabutowari.ts(5,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/Kabutowari.ts(167,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Kabutowari.ts(409,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Kabutowari.ts(546,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Katana.ts(4,30): error TS2307: Cannot find module 'server/services/ParryService' or its corresponding type declarations.
+src/server/combat/Katana.ts(6,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/Katana.ts(174,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Katana.ts(423,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Katana.ts(628,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/KibaBlades.ts(4,30): error TS2307: Cannot find module 'server/services/ParryService' or its corresponding type declarations.
+src/server/combat/KibaBlades.ts(6,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/KibaBlades.ts(106,71): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/KibaBlades.ts(362,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/KibaBlades.ts(625,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/KibaBlades.ts(798,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/KickStyle.ts(5,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/KickStyle.ts(211,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/KickStyle.ts(480,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/KickStyle.ts(690,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Kunai.ts(4,29): error TS2307: Cannot find module 'server/combat/KatanaParry' or its corresponding type declarations.
+src/server/combat/Kunai.ts(7,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/Kunai.ts(167,86): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Kunai.ts(422,86): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Kunai.ts(530,40): error TS2551: Property 'HitBox' does not exist on type 'AttackService'. Did you mean 'hitBox'?
+src/server/combat/Kunai.ts(599,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Kunai.ts(712,74): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/LanzaDelRelampago.ts(5,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/LanzaDelRelampago.ts(178,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/LanzaDelRelampago.ts(421,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/LanzaDelRelampago.ts(560,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/LavaScythe.ts(5,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/LavaScythe.ts(220,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/LavaScythe.ts(460,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/LavaScythe.ts(597,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Masamune.ts(228,39): error TS2345: Argument of type 'Instance' is not assignable to parameter of type 'Model'.
+  Type 'Instance' is missing the following properties from type 'Model': _nominal_Model, ModelStreamingMode, PrimaryPart, WorldPivot, and 20 more.
+src/server/combat/Masamune.ts(228,63): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Masamune.ts(287,63): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Masamune.ts(426,59): error TS2345: Argument of type 'Instance' is not assignable to parameter of type 'Model'.
+  Type 'Instance' is missing the following properties from type 'Model': _nominal_Model, ModelStreamingMode, PrimaryPart, WorldPivot, and 20 more.
+src/server/combat/Masamune.ts(431,58): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/Masamune.ts(435,59): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/Masamune.ts(517,40): error TS2345: Argument of type 'Instance' is not assignable to parameter of type 'Model'.
+  Type 'Instance' is missing the following properties from type 'Model': _nominal_Model, ModelStreamingMode, PrimaryPart, WorldPivot, and 20 more.
+src/server/combat/Masamune.ts(517,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Masamune.ts(652,61): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/MetalScythe.ts(5,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/MetalScythe.ts(166,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/MetalScythe.ts(409,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/MetalScythe.ts(547,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Mizunoken.ts(5,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/Mizunoken.ts(175,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Mizunoken.ts(419,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Mizunoken.ts(555,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/MortalBlades.ts(5,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/MortalBlades.ts(218,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/MortalBlades.ts(459,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/MortalBlades.ts(593,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/NanashakuJitte.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/NanashakuJitte.ts(113,25): error TS2349: This expression is not callable.
+  Type 'TweenInfo' has no call signatures.
+src/server/combat/NanashakuJitte.ts(136,41): error TS2339: Property 'PlayerData' does not exist on type 'ServerStorage'.
+src/server/combat/NanashakuJitte.ts(136,67): error TS2532: Object is possibly 'undefined'.
+src/server/combat/NanashakuJitte.ts(138,26): error TS2339: Property 'PlayerData' does not exist on type 'ServerStorage'.
+src/server/combat/NanashakuJitte.ts(140,36): error TS2339: Property 'PlayerData' does not exist on type 'ServerStorage'.
+src/server/combat/NanashakuJitte.ts(142,17): error TS2339: Property 'CheckVil' does not exist on type '_G'.
+src/server/combat/NanashakuJitte.ts(168,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/NanashakuJitte.ts(348,9): error TS2322: Type 'Instance | undefined' is not assignable to type 'BodyVelocity | undefined'.
+  Type 'Instance' is missing the following properties from type 'BodyVelocity': _nominal_BodyVelocity, MaxForce, P, Velocity, and 3 more.
+src/server/combat/NanashakuJitte.ts(349,9): error TS18048: 'bv1' is possibly 'undefined'.
+src/server/combat/NanashakuJitte.ts(349,13): error TS2339: Property 'Time' does not exist on type 'BodyVelocity'.
+src/server/combat/NanashakuJitte.ts(402,42): error TS2339: Property 'PlayerData' does not exist on type 'ServerStorage'.
+src/server/combat/NanashakuJitte.ts(402,68): error TS2532: Object is possibly 'undefined'.
+src/server/combat/NanashakuJitte.ts(404,27): error TS2339: Property 'PlayerData' does not exist on type 'ServerStorage'.
+src/server/combat/NanashakuJitte.ts(406,37): error TS2339: Property 'PlayerData' does not exist on type 'ServerStorage'.
+src/server/combat/NanashakuJitte.ts(408,18): error TS2339: Property 'CheckVil' does not exist on type '_G'.
+src/server/combat/NanashakuJitte.ts(435,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/NanashakuJitte.ts(532,9): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/NanashakuJitte.ts(534,5): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/NanashakuJitte.ts(557,39): error TS2339: Property 'PlayerData' does not exist on type 'ServerStorage'.
+src/server/combat/NanashakuJitte.ts(557,65): error TS2532: Object is possibly 'undefined'.
+src/server/combat/NanashakuJitte.ts(559,24): error TS2339: Property 'PlayerData' does not exist on type 'ServerStorage'.
+src/server/combat/NanashakuJitte.ts(561,34): error TS2339: Property 'PlayerData' does not exist on type 'ServerStorage'.
+src/server/combat/NanashakuJitte.ts(563,15): error TS2339: Property 'CheckVil' does not exist on type '_G'.
+src/server/combat/NanashakuJitte.ts(589,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Nuibari.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/Nuibari.ts(10,23): error TS2532: Object is possibly 'undefined'.
+src/server/combat/Nuibari.ts(10,114): error TS2339: Property 'CombatFunctions' does not exist on type 'Instance'.
+src/server/combat/Nuibari.ts(115,25): error TS2349: This expression is not callable.
+  Type 'TweenInfo' has no call signatures.
+src/server/combat/Nuibari.ts(141,8): error TS2588: Cannot assign to 'bleedd' because it is a constant.
+src/server/combat/Nuibari.ts(160,14): error TS1312: Did you mean to use a ':'? An '=' can only follow a property name when the containing object literal is part of a destructuring pattern.
+src/server/combat/Nuibari.ts(166,5): error TS2322: Type 'boolean' is not assignable to type 'CFrame'.
+src/server/combat/Nuibari.ts(166,54): error TS2349: This expression is not callable.
+  Type 'CFrame' has no call signatures.
+src/server/combat/Nuibari.ts(187,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Nuibari.ts(367,9): error TS2322: Type 'Instance | undefined' is not assignable to type 'BodyVelocity | undefined'.
+  Type 'Instance' is missing the following properties from type 'BodyVelocity': _nominal_BodyVelocity, MaxForce, P, Velocity, and 3 more.
+src/server/combat/Nuibari.ts(368,9): error TS18048: 'bv1' is possibly 'undefined'.
+src/server/combat/Nuibari.ts(368,13): error TS2339: Property 'Time' does not exist on type 'BodyVelocity'.
+src/server/combat/Nuibari.ts(423,9): error TS2588: Cannot assign to 'bleedd' because it is a constant.
+src/server/combat/Nuibari.ts(445,5): error TS2322: Type 'boolean' is not assignable to type 'CFrame'.
+src/server/combat/Nuibari.ts(445,54): error TS2349: This expression is not callable.
+  Type 'CFrame' has no call signatures.
+src/server/combat/Nuibari.ts(466,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Nuibari.ts(576,5): error TS18046: 'Parry' is of type 'unknown'.
+src/server/combat/Nuibari.ts(589,9): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/Nuibari.ts(591,5): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/Nuibari.ts(615,6): error TS2588: Cannot assign to 'bleedd' because it is a constant.
+src/server/combat/Nuibari.ts(638,5): error TS2322: Type 'boolean' is not assignable to type 'CFrame'.
+src/server/combat/Nuibari.ts(638,54): error TS2349: This expression is not callable.
+  Type 'CFrame' has no call signatures.
+src/server/combat/Nuibari.ts(659,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Nuibari.ts(749,10): error TS2339: Property 'task' does not exist on type 'typeof task'.
+src/server/combat/Pitchfork.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/Pitchfork.ts(112,25): error TS2349: This expression is not callable.
+  Type 'TweenInfo' has no call signatures.
+src/server/combat/Pitchfork.ts(152,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Pitchfork.ts(332,9): error TS2322: Type 'Instance | undefined' is not assignable to type 'BodyVelocity | undefined'.
+  Type 'Instance' is missing the following properties from type 'BodyVelocity': _nominal_BodyVelocity, MaxForce, P, Velocity, and 3 more.
+src/server/combat/Pitchfork.ts(333,9): error TS18048: 'bv1' is possibly 'undefined'.
+src/server/combat/Pitchfork.ts(333,13): error TS2339: Property 'Time' does not exist on type 'BodyVelocity'.
+src/server/combat/Pitchfork.ts(402,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Pitchfork.ts(499,9): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/Pitchfork.ts(502,5): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/Pitchfork.ts(543,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Pitchfork.ts(552,23): error TS2339: Property 'PlayerData' does not exist on type 'ServerStorage'.
+src/server/combat/PoisonScythe.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/PoisonScythe.ts(112,25): error TS2349: This expression is not callable.
+  Type 'TweenInfo' has no call signatures.
+src/server/combat/PoisonScythe.ts(153,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/PoisonScythe.ts(333,9): error TS2322: Type 'Instance | undefined' is not assignable to type 'BodyVelocity | undefined'.
+  Type 'Instance' is missing the following properties from type 'BodyVelocity': _nominal_BodyVelocity, MaxForce, P, Velocity, and 3 more.
+src/server/combat/PoisonScythe.ts(334,9): error TS18048: 'bv1' is possibly 'undefined'.
+src/server/combat/PoisonScythe.ts(334,13): error TS2339: Property 'Time' does not exist on type 'BodyVelocity'.
+src/server/combat/PoisonScythe.ts(404,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/PoisonScythe.ts(501,9): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/PoisonScythe.ts(504,5): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/PoisonScythe.ts(544,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Puppet.ts(5,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/Puppet.ts(26,5): error TS2322: Type 'Player | undefined' is not assignable to type 'Model | undefined'.
+  Type 'Player' is missing the following properties from type 'Model': _nominal_Model, ModelStreamingMode, PrimaryPart, WorldPivot, and 20 more.
+src/server/combat/Puppet.ts(228,69): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Puppet.ts(236,35): error TS2367: This comparison appears to be unintentional because the types '"Yotsuki"' and '"Rai"' have no overlap.
+src/server/combat/Puppet.ts(395,51): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/Puppet.ts(401,52): error TS2339: Property 'CFrame' does not exist on type 'Instance'.
+src/server/combat/Puppet.ts(496,68): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Puppet.ts(504,34): error TS2367: This comparison appears to be unintentional because the types '"Yotsuki"' and '"Rai"' have no overlap.
+src/server/combat/Puppet.ts(702,61): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Puppet.ts(710,32): error TS2367: This comparison appears to be unintentional because the types '"Yotsuki"' and '"Rai"' have no overlap.
+src/server/combat/Puppet.ts(956,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Puppet.ts(1167,68): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Puppet.ts(1337,61): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/PuppetDuelist.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/PuppetDuelist.ts(113,25): error TS2349: This expression is not callable.
+  Type 'TweenInfo' has no call signatures.
+src/server/combat/PuppetDuelist.ts(152,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/PuppetDuelist.ts(332,9): error TS2322: Type 'Instance | undefined' is not assignable to type 'BodyVelocity | undefined'.
+  Type 'Instance' is missing the following properties from type 'BodyVelocity': _nominal_BodyVelocity, MaxForce, P, Velocity, and 3 more.
+src/server/combat/PuppetDuelist.ts(333,9): error TS18048: 'bv1' is possibly 'undefined'.
+src/server/combat/PuppetDuelist.ts(333,13): error TS2339: Property 'Time' does not exist on type 'BodyVelocity'.
+src/server/combat/PuppetDuelist.ts(401,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/PuppetDuelist.ts(498,9): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/PuppetDuelist.ts(500,5): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/PuppetDuelist.ts(538,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/PuppetDuelist.ts(547,23): error TS2339: Property 'PlayerData' does not exist on type 'ServerStorage'.
+src/server/combat/PuppetDuelistChidori.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/PuppetDuelistChidori.ts(113,25): error TS2349: This expression is not callable.
+  Type 'TweenInfo' has no call signatures.
+src/server/combat/PuppetDuelistChidori.ts(152,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/PuppetDuelistChidori.ts(332,9): error TS2322: Type 'Instance | undefined' is not assignable to type 'BodyVelocity | undefined'.
+  Type 'Instance' is missing the following properties from type 'BodyVelocity': _nominal_BodyVelocity, MaxForce, P, Velocity, and 3 more.
+src/server/combat/PuppetDuelistChidori.ts(333,9): error TS18048: 'bv1' is possibly 'undefined'.
+src/server/combat/PuppetDuelistChidori.ts(333,13): error TS2339: Property 'Time' does not exist on type 'BodyVelocity'.
+src/server/combat/PuppetDuelistChidori.ts(401,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/PuppetDuelistChidori.ts(498,9): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/PuppetDuelistChidori.ts(500,5): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/PuppetDuelistChidori.ts(538,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/PuppetDuelistChidori.ts(547,23): error TS2339: Property 'PlayerData' does not exist on type 'ServerStorage'.
+src/server/combat/Ragnarok.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/Ragnarok.ts(121,25): error TS2349: This expression is not callable.
+  Type 'TweenInfo' has no call signatures.
+src/server/combat/Ragnarok.ts(160,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Ragnarok.ts(340,9): error TS2322: Type 'Instance | undefined' is not assignable to type 'BodyVelocity | undefined'.
+  Type 'Instance' is missing the following properties from type 'BodyVelocity': _nominal_BodyVelocity, MaxForce, P, Velocity, and 3 more.
+src/server/combat/Ragnarok.ts(341,9): error TS18048: 'bv1' is possibly 'undefined'.
+src/server/combat/Ragnarok.ts(341,13): error TS2339: Property 'Time' does not exist on type 'BodyVelocity'.
+src/server/combat/Ragnarok.ts(409,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Ragnarok.ts(506,9): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/Ragnarok.ts(508,5): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/Ragnarok.ts(547,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/RaijinKunai.ts(258,84): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/RaijinKunai.ts(485,84): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/RaijinKunai.ts(625,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/RainScythe.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/RainScythe.ts(121,25): error TS2349: This expression is not callable.
+  Type 'TweenInfo' has no call signatures.
+src/server/combat/RainScythe.ts(160,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/RainScythe.ts(340,9): error TS2322: Type 'Instance | undefined' is not assignable to type 'BodyVelocity | undefined'.
+  Type 'Instance' is missing the following properties from type 'BodyVelocity': _nominal_BodyVelocity, MaxForce, P, Velocity, and 3 more.
+src/server/combat/RainScythe.ts(341,9): error TS18048: 'bv1' is possibly 'undefined'.
+src/server/combat/RainScythe.ts(341,13): error TS2339: Property 'Time' does not exist on type 'BodyVelocity'.
+src/server/combat/RainScythe.ts(409,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/RainScythe.ts(506,9): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/RainScythe.ts(508,5): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/RainScythe.ts(547,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Samehada.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/Samehada.ts(10,23): error TS2532: Object is possibly 'undefined'.
+src/server/combat/Samehada.ts(10,114): error TS2339: Property 'CombatFunctions' does not exist on type 'Instance'.
+src/server/combat/Samehada.ts(113,25): error TS2349: This expression is not callable.
+  Type 'TweenInfo' has no call signatures.
+src/server/combat/Samehada.ts(156,5): error TS2322: Type 'boolean' is not assignable to type 'CFrame'.
+src/server/combat/Samehada.ts(156,54): error TS2349: This expression is not callable.
+  Type 'CFrame' has no call signatures.
+src/server/combat/Samehada.ts(177,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Samehada.ts(357,9): error TS2322: Type 'Instance | undefined' is not assignable to type 'BodyVelocity | undefined'.
+  Type 'Instance' is missing the following properties from type 'BodyVelocity': _nominal_BodyVelocity, MaxForce, P, Velocity, and 3 more.
+src/server/combat/Samehada.ts(358,9): error TS18048: 'bv1' is possibly 'undefined'.
+src/server/combat/Samehada.ts(358,13): error TS2339: Property 'Time' does not exist on type 'BodyVelocity'.
+src/server/combat/Samehada.ts(424,16): error TS1312: Did you mean to use a ':'? An '=' can only follow a property name when the containing object literal is part of a destructuring pattern.
+src/server/combat/Samehada.ts(430,5): error TS2322: Type 'boolean' is not assignable to type 'CFrame'.
+src/server/combat/Samehada.ts(430,54): error TS2349: This expression is not callable.
+  Type 'CFrame' has no call signatures.
+src/server/combat/Samehada.ts(451,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Samehada.ts(561,5): error TS18046: 'Parry' is of type 'unknown'.
+src/server/combat/Samehada.ts(574,9): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/Samehada.ts(576,5): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/Samehada.ts(612,12): error TS1312: Did you mean to use a ':'? An '=' can only follow a property name when the containing object literal is part of a destructuring pattern.
+src/server/combat/Samehada.ts(618,5): error TS2322: Type 'boolean' is not assignable to type 'CFrame'.
+src/server/combat/Samehada.ts(618,54): error TS2349: This expression is not callable.
+  Type 'CFrame' has no call signatures.
+src/server/combat/Samehada.ts(639,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Samehada.ts(730,10): error TS2339: Property 'task' does not exist on type 'typeof task'.
+src/server/combat/Scythe.ts(5,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/Scythe.ts(164,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Scythe.ts(406,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Scythe.ts(543,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Shibuki.ts(5,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/Shibuki.ts(224,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Shibuki.ts(463,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Shibuki.ts(592,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Shichiseiken.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/Shichiseiken.ts(113,25): error TS2349: This expression is not callable.
+  Type 'TweenInfo' has no call signatures.
+src/server/combat/Shichiseiken.ts(152,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Shichiseiken.ts(332,9): error TS2322: Type 'Instance | undefined' is not assignable to type 'BodyVelocity | undefined'.
+  Type 'Instance' is missing the following properties from type 'BodyVelocity': _nominal_BodyVelocity, MaxForce, P, Velocity, and 3 more.
+src/server/combat/Shichiseiken.ts(333,9): error TS18048: 'bv1' is possibly 'undefined'.
+src/server/combat/Shichiseiken.ts(333,13): error TS2339: Property 'Time' does not exist on type 'BodyVelocity'.
+src/server/combat/Shichiseiken.ts(401,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Shichiseiken.ts(498,9): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/Shichiseiken.ts(500,5): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/Shichiseiken.ts(538,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ShoScythe.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/ShoScythe.ts(112,25): error TS2349: This expression is not callable.
+  Type 'TweenInfo' has no call signatures.
+src/server/combat/ShoScythe.ts(152,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ShoScythe.ts(332,9): error TS2322: Type 'Instance | undefined' is not assignable to type 'BodyVelocity | undefined'.
+  Type 'Instance' is missing the following properties from type 'BodyVelocity': _nominal_BodyVelocity, MaxForce, P, Velocity, and 3 more.
+src/server/combat/ShoScythe.ts(333,9): error TS18048: 'bv1' is possibly 'undefined'.
+src/server/combat/ShoScythe.ts(333,13): error TS2339: Property 'Time' does not exist on type 'BodyVelocity'.
+src/server/combat/ShoScythe.ts(402,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ShoScythe.ts(499,9): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/ShoScythe.ts(502,5): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/ShoScythe.ts(542,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ShoScythe.ts(551,23): error TS2339: Property 'PlayerData' does not exist on type 'ServerStorage'.
+src/server/combat/SnowflakeChakrams.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/SnowflakeChakrams.ts(40,30): error TS2339: Property 'Value' does not exist on type 'Instance'.
+src/server/combat/SnowflakeChakrams.ts(41,29): error TS2339: Property 'Value' does not exist on type 'Instance'.
+src/server/combat/SnowflakeChakrams.ts(117,25): error TS2349: This expression is not callable.
+  Type 'TweenInfo' has no call signatures.
+src/server/combat/SnowflakeChakrams.ts(154,16): error TS1312: Did you mean to use a ':'? An '=' can only follow a property name when the containing object literal is part of a destructuring pattern.
+src/server/combat/SnowflakeChakrams.ts(164,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/SnowflakeChakrams.ts(344,9): error TS2322: Type 'Instance | undefined' is not assignable to type 'BodyVelocity | undefined'.
+  Type 'Instance' is missing the following properties from type 'BodyVelocity': _nominal_BodyVelocity, MaxForce, P, Velocity, and 3 more.
+src/server/combat/SnowflakeChakrams.ts(345,9): error TS18048: 'bv1' is possibly 'undefined'.
+src/server/combat/SnowflakeChakrams.ts(345,13): error TS2339: Property 'Time' does not exist on type 'BodyVelocity'.
+src/server/combat/SnowflakeChakrams.ts(411,17): error TS1312: Did you mean to use a ':'? An '=' can only follow a property name when the containing object literal is part of a destructuring pattern.
+src/server/combat/SnowflakeChakrams.ts(414,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/SnowflakeChakrams.ts(515,4): error TS2588: Cannot assign to 'offset' because it is a constant.
+src/server/combat/SnowflakeChakrams.ts(519,4): error TS2588: Cannot assign to 'offset' because it is a constant.
+src/server/combat/SnowflakeChakrams.ts(529,9): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/SnowflakeChakrams.ts(531,5): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/SnowflakeChakrams.ts(568,14): error TS1312: Did you mean to use a ':'? An '=' can only follow a property name when the containing object literal is part of a destructuring pattern.
+src/server/combat/SnowflakeChakrams.ts(578,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/SnowflakeChakrams.ts(587,23): error TS2339: Property 'PlayerData' does not exist on type 'ServerStorage'.
+src/server/combat/SSpear.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/SSpear.ts(112,25): error TS2349: This expression is not callable.
+  Type 'TweenInfo' has no call signatures.
+src/server/combat/SSpear.ts(153,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/SSpear.ts(333,9): error TS2322: Type 'Instance | undefined' is not assignable to type 'BodyVelocity | undefined'.
+  Type 'Instance' is missing the following properties from type 'BodyVelocity': _nominal_BodyVelocity, MaxForce, P, Velocity, and 3 more.
+src/server/combat/SSpear.ts(334,9): error TS18048: 'bv1' is possibly 'undefined'.
+src/server/combat/SSpear.ts(334,13): error TS2339: Property 'Time' does not exist on type 'BodyVelocity'.
+src/server/combat/SSpear.ts(404,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/SSpear.ts(501,9): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/SSpear.ts(504,5): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/SSpear.ts(544,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/StrongFist.ts(5,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/StrongFist.ts(211,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/StrongFist.ts(480,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/StrongFist.ts(701,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/SwordOfKusanagi.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/SwordOfKusanagi.ts(112,25): error TS2349: This expression is not callable.
+  Type 'TweenInfo' has no call signatures.
+src/server/combat/SwordOfKusanagi.ts(150,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/SwordOfKusanagi.ts(177,19): error TS7006: Parameter 'num' implicitly has an 'any' type.
+src/server/combat/SwordOfKusanagi.ts(177,23): error TS7006: Parameter 'faster' implicitly has an 'any' type.
+src/server/combat/SwordOfKusanagi.ts(177,30): error TS7006: Parameter 'lastOverride' implicitly has an 'any' type.
+src/server/combat/SwordOfKusanagi.ts(177,43): error TS7006: Parameter 'firstOverride' implicitly has an 'any' type.
+src/server/combat/SwordOfKusanagi.ts(330,10): error TS2322: Type 'Instance | undefined' is not assignable to type 'BodyVelocity | undefined'.
+  Type 'Instance' is missing the following properties from type 'BodyVelocity': _nominal_BodyVelocity, MaxForce, P, Velocity, and 3 more.
+src/server/combat/SwordOfKusanagi.ts(331,10): error TS18048: 'bv1' is possibly 'undefined'.
+src/server/combat/SwordOfKusanagi.ts(331,14): error TS2339: Property 'Time' does not exist on type 'BodyVelocity'.
+src/server/combat/SwordOfKusanagi.ts(398,66): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/SwordOfKusanagi.ts(420,5): error TS2554: Expected 4 arguments, but got 2.
+src/server/combat/SwordOfKusanagi.ts(422,4): error TS2349: This expression is not callable.
+  Type 'Number' has no call signatures.
+src/server/combat/SwordOfKusanagi.ts(437,20): error TS2304: Cannot find name 'i'.
+src/server/combat/SwordOfKusanagi.ts(437,27): error TS2304: Cannot find name 'i'.
+src/server/combat/SwordOfKusanagi.ts(458,21): error TS7006: Parameter 'num' implicitly has an 'any' type.
+src/server/combat/SwordOfKusanagi.ts(458,25): error TS7006: Parameter 'faster' implicitly has an 'any' type.
+src/server/combat/SwordOfKusanagi.ts(458,32): error TS7006: Parameter 'lastOverride' implicitly has an 'any' type.
+src/server/combat/SwordOfKusanagi.ts(534,10): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/SwordOfKusanagi.ts(536,6): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/SwordOfKusanagi.ts(573,63): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/SwordOfKusanagi.ts(620,4): error TS2554: Expected 3 arguments, but got 2.
+src/server/combat/SwordOfKusanagi.ts(622,3): error TS2349: This expression is not callable.
+  Type 'Number' has no call signatures.
+src/server/combat/Tanto.ts(4,30): error TS2307: Cannot find module 'server/services/ParryService' or its corresponding type declarations.
+src/server/combat/Tanto.ts(6,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/Tanto.ts(185,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Tanto.ts(449,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Tanto.ts(622,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ThunderKatana.ts(5,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/ThunderKatana.ts(225,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ThunderKatana.ts(466,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/ThunderKatana.ts(600,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/TwinDragonFist.ts(5,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/TwinDragonFist.ts(168,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/TwinDragonFist.ts(424,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/TwinDragonFist.ts(571,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/UchihaSword.ts(5,5): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/UchihaSword.ts(98,71): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/UchihaSword.ts(361,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/UchihaSword.ts(628,101): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/UchihaSword.ts(807,73): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/WeakerBlackRod.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/WeakerBlackRod.ts(96,25): error TS2349: This expression is not callable.
+  Type 'Boolean' has no call signatures.
+src/server/combat/WeakerBlackRod.ts(112,25): error TS2349: This expression is not callable.
+  Type 'TweenInfo' has no call signatures.
+src/server/combat/WeakerBlackRod.ts(151,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/WeakerBlackRod.ts(331,9): error TS2322: Type 'Instance | undefined' is not assignable to type 'BodyVelocity | undefined'.
+  Type 'Instance' is missing the following properties from type 'BodyVelocity': _nominal_BodyVelocity, MaxForce, P, Velocity, and 3 more.
+src/server/combat/WeakerBlackRod.ts(332,9): error TS18048: 'bv1' is possibly 'undefined'.
+src/server/combat/WeakerBlackRod.ts(332,13): error TS2339: Property 'Time' does not exist on type 'BodyVelocity'.
+src/server/combat/WeakerBlackRod.ts(400,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/WeakerBlackRod.ts(497,9): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/WeakerBlackRod.ts(499,5): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/WeakerBlackRod.ts(537,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/WukongStaff.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/WukongStaff.ts(101,25): error TS2349: This expression is not callable.
+  Type 'TweenInfo' has no call signatures.
+src/server/combat/WukongStaff.ts(150,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/WukongStaff.ts(335,9): error TS2322: Type 'Instance | undefined' is not assignable to type 'BodyVelocity | undefined'.
+  Type 'Instance' is missing the following properties from type 'BodyVelocity': _nominal_BodyVelocity, MaxForce, P, Velocity, and 3 more.
+src/server/combat/WukongStaff.ts(336,9): error TS18048: 'bv1' is possibly 'undefined'.
+src/server/combat/WukongStaff.ts(336,13): error TS2339: Property 'Time' does not exist on type 'BodyVelocity'.
+src/server/combat/WukongStaff.ts(413,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/WukongStaff.ts(429,23): error TS7006: Parameter 'position' implicitly has an 'any' type.
+src/server/combat/WukongStaff.ts(445,10): error TS2695: Left side of comma operator is unused and has no side effects.
+src/server/combat/WukongStaff.ts(449,7): error TS2461: Type 'boolean' is not an array type.
+src/server/combat/WukongStaff.ts(454,29): error TS2339: Property 'Assets' does not exist on type 'ServerStorage'.
+src/server/combat/WukongStaff.ts(458,5): error TS2349: This expression is not callable.
+  Type 'thread' has no call signatures.
+src/server/combat/WukongStaff.ts(569,9): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/WukongStaff.ts(571,5): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+src/server/combat/WukongStaff.ts(597,19): error TS2532: Object is possibly 'undefined'.
+src/server/combat/WukongStaff.ts(597,51): error TS2339: Property 'Value' does not exist on type 'Instance'.
+src/server/combat/WukongStaff.ts(611,11): error TS1155: 'const' declarations must be initialized.
+src/server/combat/WukongStaff.ts(615,6): error TS2588: Cannot assign to 'doStabby' because it is a constant.
+src/server/combat/WukongStaff.ts(636,14): error TS2454: Variable 'dopoison' is used before being assigned.
+src/server/combat/WukongStaff.ts(639,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/WukongStaff.ts(649,23): error TS2339: Property 'PlayerData' does not exist on type 'ServerStorage'.
+src/server/combat/XiBlades.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/XiBlades.ts(152,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/XiBlades.ts(406,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/XiBlades.ts(545,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/XiTanto.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/XiTanto.ts(158,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/XiTanto.ts(419,65): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/XiTanto.ts(563,62): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Yeti.ts(4,10): error TS2305: Module '"server/combat/CombatUtil"' has no exported member 'debrisAddItem'.
+src/server/combat/Yeti.ts(144,63): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Yeti.ts(402,64): error TS2304: Cannot find name 'DamagePacket'.
+src/server/combat/Yeti.ts(595,61): error TS2304: Cannot find name 'DamagePacket'.
+src/server/services/AdminCommandService.ts(233,32): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(this: readonly defined[], callback: (value: Player | undefined, index: number, array: readonly (Player | undefined)[]) => value is Player | undefined): (Player | undefined)[]', gave the following error.
+    The 'this' context of type '(Player | undefined)[]' is not assignable to method's 'this' of type 'readonly defined[]'.
+      Type 'Player | undefined' is not assignable to type 'defined'.
+        Type 'undefined' is not assignable to type 'defined'.
+  Overload 2 of 2, '(this: readonly defined[], callback: (value: Player | undefined, index: number, array: readonly (Player | undefined)[]) => boolean | undefined): (Player | undefined)[]', gave the following error.
+    The 'this' context of type '(Player | undefined)[]' is not assignable to method's 'this' of type 'readonly defined[]'.
+      Type 'Player | undefined' is not assignable to type 'defined'.
+        Type 'undefined' is not assignable to type 'defined'.
+src/server/services/ApartmentService.ts(45,46): error TS2802: Type 'IterableFunction<LuaTuple<[string, number]>>' can only be iterated through when using the '--downlevelIteration' flag or with a '--target' of 'es2015' or higher.
+src/server/services/ApartmentService.ts(57,42): error TS2802: Type 'IterableFunction<LuaTuple<[string, number]>>' can only be iterated through when using the '--downlevelIteration' flag or with a '--target' of 'es2015' or higher.
+src/server/services/EconomyGuiService.ts(18,2): error TS2740: Type 'Color3' is missing the following properties from type 'BrickColor<keyof BrickColorsByNumber>': _nominal_BrickColor, Number, Name, Color, and 3 more.
+src/server/services/EconomyGuiService.ts(19,2): error TS2740: Type 'Color3' is missing the following properties from type 'BrickColor<keyof BrickColorsByNumber>': _nominal_BrickColor, Number, Name, Color, and 3 more.
+src/server/services/EconomyGuiService.ts(20,2): error TS2740: Type 'Color3' is missing the following properties from type 'BrickColor<keyof BrickColorsByNumber>': _nominal_BrickColor, Number, Name, Color, and 3 more.
+src/server/services/EconomyGuiService.ts(21,2): error TS2740: Type 'Color3' is missing the following properties from type 'BrickColor<keyof BrickColorsByNumber>': _nominal_BrickColor, Number, Name, Color, and 3 more.
+src/server/services/EconomyGuiService.ts(22,2): error TS2740: Type 'Color3' is missing the following properties from type 'BrickColor<keyof BrickColorsByNumber>': _nominal_BrickColor, Number, Name, Color, and 3 more.
+src/server/services/EconomyGuiService.ts(23,2): error TS2740: Type 'Color3' is missing the following properties from type 'BrickColor<keyof BrickColorsByNumber>': _nominal_BrickColor, Number, Name, Color, and 3 more.
+src/server/services/EconomyGuiService.ts(24,2): error TS2740: Type 'Color3' is missing the following properties from type 'BrickColor<keyof BrickColorsByNumber>': _nominal_BrickColor, Number, Name, Color, and 3 more.
+src/server/services/EconomyGuiService.ts(25,2): error TS2740: Type 'Color3' is missing the following properties from type 'BrickColor<keyof BrickColorsByNumber>': _nominal_BrickColor, Number, Name, Color, and 3 more.
+src/server/services/EconomyGuiService.ts(26,2): error TS2740: Type 'Color3' is missing the following properties from type 'BrickColor<keyof BrickColorsByNumber>': _nominal_BrickColor, Number, Name, Color, and 3 more.
+src/server/services/EconomyGuiService.ts(103,9): error TS2322: Type 'unknown' is not assignable to type 'Record<string, unknown>'.
+src/server/services/EconomyGuiService.ts(110,10): error TS2322: Type 'unknown' is not assignable to type 'Record<string, unknown>'.
+src/server/services/EconomyGuiService.ts(116,10): error TS2322: Type 'unknown' is not assignable to type 'Record<string, unknown>'.
+src/server/services/EconomyGuiService.ts(123,10): error TS2322: Type 'unknown' is not assignable to type 'Record<string, unknown>'.
+src/server/services/EconomyGuiService.ts(132,9): error TS2322: Type 'unknown' is not assignable to type 'Record<string, boolean>'.
+src/server/services/EconomyGuiService.ts(135,9): error TS2322: Type 'unknown' is not assignable to type 'Record<string, boolean>'.
+src/server/services/EconomyGuiService.ts(152,10): error TS2322: Type 'unknown' is not assignable to type 'Record<string, unknown>'.
+src/server/services/EconomyGuiService.ts(158,10): error TS2322: Type 'unknown' is not assignable to type 'Record<string, unknown>'.
+src/server/services/EconomyGuiService.ts(166,10): error TS2322: Type 'unknown' is not assignable to type 'Record<string, boolean>'.
+src/server/services/EconomyGuiService.ts(176,10): error TS2322: Type 'unknown' is not assignable to type 'Record<string, boolean>'.
+src/server/services/EconomyGuiService.ts(182,10): error TS2322: Type 'unknown' is not assignable to type 'Record<string, unknown>'.
+src/server/services/EconomyGuiService.ts(188,10): error TS2322: Type 'unknown' is not assignable to type 'Record<string, boolean>'.
+src/server/services/EconomyGuiService.ts(195,10): error TS2322: Type 'unknown' is not assignable to type 'Record<string, unknown>'.
+src/server/services/EconomyGuiService.ts(368,29): error TS2802: Type 'IterableFunction<LuaTuple<[string, boolean]>>' can only be iterated through when using the '--downlevelIteration' flag or with a '--target' of 'es2015' or higher.
+src/server/services/EconomyGuiService.ts(792,11): error TS2322: Type 'unknown' is not assignable to type 'Record<string, number>'.
+src/server/services/EconomyGuiService.ts(885,10): error TS2322: Type 'unknown' is not assignable to type 'Record<string, number>'.
+src/server/services/EconomyGuiService.ts(1446,10): error TS2322: Type 'unknown' is not assignable to type 'Record<string, number>'.
+src/server/services/EconomyGuiService.ts(1496,11): error TS2322: Type 'unknown' is not assignable to type 'Record<string, number>'.
+src/server/services/EconomyService.ts(167,43): error TS2802: Type 'IterableFunction<LuaTuple<[string, string]>>' can only be iterated through when using the '--downlevelIteration' flag or with a '--target' of 'es2015' or higher.
+src/server/services/FriendshipService.ts(85,34): error TS2802: Type 'IterableFunction<LuaTuple<[string | number, number | boolean]>>' can only be iterated through when using the '--downlevelIteration' flag or with a '--target' of 'es2015' or higher.
+src/server/services/GripModuleService.ts(323,15): error TS2571: Object is of type 'unknown'.
+src/server/services/GripModuleService.ts(553,44): error TS2339: Property 'Backpack' does not exist on type 'Player'.
+src/server/services/GripModuleService.ts(570,39): error TS2339: Property 'Backpack' does not exist on type 'Player'.
+src/server/services/MahoragaSummonService.ts(50,88): error TS18046: 'conn' is of type 'unknown'.
+src/server/services/MalevolentShrineService.ts(368,20): error TS18046: 'data' is of type 'unknown'.
+src/server/services/MalevolentShrineService.ts(370,21): error TS18046: 'data' is of type 'unknown'.
+src/server/services/MalevolentShrineService.ts(377,22): error TS18046: 'data' is of type 'unknown'.
+src/server/services/MineHandlerService.ts(87,31): error TS2802: Type 'Map<number, Tool>' can only be iterated through when using the '--downlevelIteration' flag or with a '--target' of 'es2015' or higher.
+src/server/services/MineHandlerService.ts(535,39): error TS2802: Type 'IterableFunction<LuaTuple<[string, number]>>' can only be iterated through when using the '--downlevelIteration' flag or with a '--target' of 'es2015' or higher.
+src/server/services/MineHandlerService.ts(563,46): error TS2802: Type 'IterableFunction<LuaTuple<[string, number]>>' can only be iterated through when using the '--downlevelIteration' flag or with a '--target' of 'es2015' or higher.
+src/server/services/MineHandlerService.ts(679,46): error TS2802: Type 'IterableFunction<LuaTuple<[string, number]>>' can only be iterated through when using the '--downlevelIteration' flag or with a '--target' of 'es2015' or higher.
+src/server/services/RaidEventService.ts(101,32): error TS2339: Property 'chance' does not exist on type 'string'.
+src/server/services/RaidEventService.ts(102,49): error TS2339: Property 'toolName' does not exist on type 'string'.
+src/server/services/RaidEventService.ts(137,83): error TS2345: Argument of type 'unknown' is not assignable to parameter of type 'number'.
+src/server/services/RaidEventService.ts(183,41): error TS2345: Argument of type 'unknown' is not assignable to parameter of type 'Player'.
+src/server/services/RaidEventService.ts(183,68): error TS2345: Argument of type 'unknown' is not assignable to parameter of type 'Player'.
+src/server/services/RankDummiesService.ts(208,40): error TS2802: Type 'IterableFunction<LuaTuple<[string, AnimEntry[]]>>' can only be iterated through when using the '--downlevelIteration' flag or with a '--target' of 'es2015' or higher.
+src/server/services/TalentsService.ts(87,36): error TS2802: Type 'IterableFunction<LuaTuple<[string, TalentEntry]>>' can only be iterated through when using the '--downlevelIteration' flag or with a '--target' of 'es2015' or higher.
+src/server/services/TalentsService.ts(187,29): error TS18048: 'profile' is possibly 'undefined'.
+src/server/services/TalentsService.ts(194,8): error TS18048: 'profile' is possibly 'undefined'.
+src/server/services/TalentsService.ts(195,5): error TS18048: 'profile' is possibly 'undefined'.
+src/server/services/TalentsService.ts(198,9): error TS18048: 'profile' is possibly 'undefined'.
+src/server/services/TalentsService.ts(199,6): error TS18048: 'profile' is possibly 'undefined'.
+src/server/services/TalentsService.ts(207,39): error TS18048: 'profile' is possibly 'undefined'.
+src/server/services/TalentsService.ts(211,4): error TS18048: 'profile' is possibly 'undefined'.
+src/shared/data/ClanInfo/index.ts(16,36): error TS2802: Type 'IterableFunction<LuaTuple<["Sand" | "Mist" | "Leaf" | "Whirlpool" | "Stone" | "Cloud", VillageClans]>>' can only be iterated through when using the '--downlevelIteration' flag or with a '--target' of 'es2015' or higher.
+src/shared/data/ClanInfo/index.ts(18,33): error TS2802: Type 'IterableFunction<LuaTuple<[string | number | symbol, any]>>' can only be iterated through when using the '--downlevelIteration' flag or with a '--target' of 'es2015' or higher.
+src/shared/data/ClanInfo/index.ts(36,87): error TS2802: Type 'IterableFunction<LuaTuple<[string, ClanInfo]>>' can only be iterated through when using the '--downlevelIteration' flag or with a '--target' of 'es2015' or higher.
+src/shared/utils/GameFunctions.ts(9,8): error TS18046: 'weight' is of type 'unknown'.
+src/shared/utils/GameFunctions.ts(11,4): error TS2322: Type 'unknown' is not assignable to type 'T'.
+  'T' could be instantiated with an arbitrary type which could be unrelated to 'unknown'.
+src/shared/utils/GameFunctions.ts(23,12): error TS18046: 'weight' is of type 'unknown'.
+src/shared/utils/RegionModule.ts(360,11): error TS2693: 'Workspace' only refers to a type, but is being used as a value here.
